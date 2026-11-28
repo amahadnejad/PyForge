@@ -73,6 +73,25 @@
 
 # ----
 
+# Wrapper Functions
+
+# def my_decorator(func):
+#     def wrapper():
+#         print("Starting ...")
+#         func()
+#         print("Finished ...")
+#     return wrapper
+
+
+# def show_message():
+#     print("Welcome To PyForge!")
+
+
+# my_decorator(show_message)()
+
+# ----
+
+
 
 
 
