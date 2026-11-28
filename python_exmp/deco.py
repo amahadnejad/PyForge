@@ -36,18 +36,28 @@
 
 # ----
 
+# def outer_function():
+#     message = "Hello Pyforge!"
+
+    # def inner_function():
+    #     print(message)
+
+    # inner_function()
+
+
+# outer_function()
+
+# ----
+
 def outer_function():
-    message = "Hello Pyforge!"
-
     def inner_function():
-        print(message)
+        print("Hello From Closure!")
 
-    inner_function()
-
-
-outer_function()
+    return inner_function
 
 
+my_function = outer_function()
+my_function()
 
 
 
