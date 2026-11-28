@@ -49,15 +49,34 @@
 
 # ----
 
-def outer_function():
-    def inner_function():
-        print("Hello From Closure!")
+# def outer_function():
+#     def inner_function():
+#         print("Hello From Closure!")
 
-    return inner_function
+    # return inner_function
 
 
-my_function = outer_function()
-my_function()
+# my_function = outer_function()
+# my_function()
+
+# ----
+
+# def greet():
+#     print("Welcome To PyForge!")
+
+
+# def execute_function(func):
+#     func()
+
+
+# execute_function(greet)
+
+# ----
+
+
+
+
+
 
 
 
