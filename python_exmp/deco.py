@@ -144,15 +144,24 @@
 
 # ----
 
+# def my_decorator(func):
+#     def wrapper(*args, **kwargs):
+#         print("Starting...")
+#         result = func(*args, **kwargs)
+#         print("Completed!")
+#         return result
+#     return wrapper
 
 
+# @my_decorator
+# def multiply(a, b):
+#     return a * b
 
 
+# result = multiply(5, 4)
+# print(f"Result: {result}")
 
-
-
-
-
+# ----
 
 
 
