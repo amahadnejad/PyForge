@@ -109,20 +109,47 @@
 
 # ----
 
-def my_decorator(func):
-    def wrapper():
-        print("Starting...")
-        func()
-        print("Completed!")
+# def my_decorator(func):
+#     def wrapper():
+#         print("Starting...")
+#         func()
+#         print("Completed!")
 
-    return wrapper
+    # return wrapper
 
 
-@my_decorator
-def say_hello():
-    print("Hello")
+# @my_decorator
+# def say_hello():
+#     print("Hello")
 
-say_hello()
+# say_hello()
+
+# ----
+
+# def my_decorator(func):
+#     def wrapper(*args, **kwargs):
+#         print("Starting...")
+#         func(*args, **kwargs)
+#         print("Completed!")
+
+    # return wrapper
+
+
+# @my_decorator
+# def greet(name):
+#     print(f"Hello {name}")
+
+
+# greet('Amir')
+
+# ----
+
+
+
+
+
+
+
 
 
 
