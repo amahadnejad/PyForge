@@ -91,26 +91,38 @@
 
 # ----
 
+# def my_decorator(func):
+#     def wrapper():
+#         print("Before Execution ...")
+#         func()
+#         print("After Execution ...")
+
+    # return wrapper
+
+
+# def say_hello():
+#     print("Hello PyForge!")
+
+
+# say_hello = my_decorator(say_hello)
+# say_hello()
+
+# ----
+
 def my_decorator(func):
     def wrapper():
-        print("Before Execution ...")
+        print("Starting...")
         func()
-        print("After Execution ...")
+        print("Completed!")
 
     return wrapper
 
 
+@my_decorator
 def say_hello():
-    print("Hello PyForge!")
+    print("Hello")
 
-
-say_hello = my_decorator(say_hello)
 say_hello()
-
-
-
-
-
 
 
 
