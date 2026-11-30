@@ -2,6 +2,7 @@
     Decorators
 """
 
+from functools import wraps
 
 # def say_hello():
 #     print("Hello")
@@ -198,5 +199,50 @@
 
 
 # calculate(10, 20)
+
+# ----
+
+# def my_decorator(func):
+#     @wraps(func)
+#     def wrapper():
+#         print("Hello")
+#         func()
+
+    # return wrapper
+
+
+# @my_decorator
+# def say_hello():
+#     print("Hello Amir")
+
+
+# print(say_hello.__name__)
+
+
+# ----
+
+
+def my_decorator(func):
+    @wraps(func)
+    def wrapper():
+        print("Starting...")
+        func()
+
+    return wrapper
+
+
+@my_decorator
+def greet():
+    """
+        This Function Will Say Hello Pyforge!
+    """
+    print("Hello Pyforge!")
+
+
+print(greet.__name__)
+print(greet.__doc__)
+greet()
+
+# ----
 
 
