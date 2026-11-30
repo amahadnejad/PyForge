@@ -284,23 +284,65 @@ from functools import wraps
 
 # ----
 
-def logger(func):
-    def wrapper(*args, **kwargs):
-        print("Function Is Starting...")
-        result = func(*args, **kwargs)
-        print("Function Is Finished...")
-        return result
+# def logger(func):
+#     def wrapper(*args, **kwargs):
+#         print("Function Is Starting...")
+#         result = func(*args, **kwargs)
+#         print("Function Is Finished...")
+#         return result
 
-    return wrapper
-
-
-
-@logger
-def calculate(a, b):
-    return a * b
+    # return wrapper
 
 
-print(calculate(10, 30))
+
+# @logger
+# def calculate(a, b):
+#     return a * b
+
+
+# print(calculate(10, 30))
+
+# ----
+
+
+# def repeat(times):
+#     def decorator(func):
+#         def wrapper():
+#             for _ in range(times):
+#                 func()
+
+    #     return wrapper
+    # return decorator
+
+
+# @repeat(3)
+# def say_hello():
+#     print("Hello")
+
+
+# say_hello()
+
+# ----
+
+def repeat(times):
+    def decorator(func):
+        def wrapper():
+            for _ in range(times):
+                func()
+        return wrapper
+    return decorator
+
+
+@repeat(5)
+def show_message():
+    print("Welcome To Pyforge!")
+
+
+show_message()
+
+
+
+
 
 
 
