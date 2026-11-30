@@ -164,6 +164,32 @@
 # ----
 
 
+# def logger(func):
+#     def wrapper():
+#         print("Before Functions...")
+#         func()
+#         print("After Functions...")
+
+    # return wrapper
+
+
+# @logger
+# def show_message():
+#     print("Welcome To PyForge!")
+
+
+# show_message()
+
+# ----
+
+
+
+
+
+
+
+
+
 
 
 
