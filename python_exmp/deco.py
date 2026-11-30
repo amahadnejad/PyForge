@@ -324,24 +324,71 @@ from functools import wraps
 
 # ----
 
-def repeat(times):
-    def decorator(func):
-        def wrapper():
-            for _ in range(times):
-                func()
-        return wrapper
-    return decorator
+# def repeat(times):
+#     def decorator(func):
+#         def wrapper():
+#             for _ in range(times):
+#                 func()
+#         return wrapper
+#     return decorator
 
 
-@repeat(5)
-def show_message():
-    print("Welcome To Pyforge!")
+# @repeat(5)
+# def show_message():
+#     print("Welcome To Pyforge!")
 
 
-show_message()
+# show_message()
 
 
+# ----
 
+
+# def logger(func):
+#     def wrapper(*args, **kwargs):
+#         print("Calling Functions...")
+#         result = func(*args, **kwargs)
+#         print("Calling Finished...")
+#         return result
+#     return wrapper
+
+
+# @logger
+# def calculate(a, b, operation='add'):
+#     if operation == 'add':
+#         return a + b
+#     return a - b
+
+
+# print(calculate(10, 5))
+# print(calculate(10, 5, operation='subtract'))
+
+# ----
+
+
+# def uppercase(func):
+#     def wrapper():
+#         result = func()
+#         return result.upper()
+#     return wrapper
+
+
+# def exclamation(func):
+#     def wrapper():
+#         result = func()
+#         return result + "!!!"
+#     return wrapper
+
+
+# @exclamation
+# @uppercase
+# def message():
+#     return "Learning Python"
+
+
+# print(message())
+
+# ----
 
 
 
