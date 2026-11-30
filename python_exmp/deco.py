@@ -266,22 +266,41 @@ from functools import wraps
 
 # ----
 
-def my_decorator(func):
+# def my_decorator(func):
+#     def wrapper(*args, **kwargs):
+#         print("Function Started...")
+#         result = func(*args, **kwargs)
+#         print("Function Finished...")
+#         return result
+#     return wrapper
+
+
+# @my_decorator
+# def calculate_sum(a, b):
+#     return a + b
+
+
+# print(calculate_sum(10, 20))
+
+# ----
+
+def logger(func):
     def wrapper(*args, **kwargs):
-        print("Function Started...")
+        print("Function Is Starting...")
         result = func(*args, **kwargs)
-        print("Function Finished...")
+        print("Function Is Finished...")
         return result
+
     return wrapper
 
 
-@my_decorator
-def calculate_sum(a, b):
-    return a + b
+
+@logger
+def calculate(a, b):
+    return a * b
 
 
-print(calculate_sum(10, 20))
-
+print(calculate(10, 30))
 
 
 
