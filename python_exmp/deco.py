@@ -246,27 +246,41 @@ from functools import wraps
 # ----
 
 
-def uppercase_decorator(func):
-    def wrapper():
-        result = func()
-        print("Updating Sentence!")
-        result = result.upper()
-        print("DONE!")
-        return result
+# def uppercase_decorator(func):
+#     def wrapper():
+#         result = func()
+#         print("Updating Sentence!")
+#         result = result.upper()
+#         print("DONE!")
+#         return result
 
+    # return wrapper
+
+
+# @uppercase_decorator
+# def get_message():
+#     return "hello python"
+
+
+# print(get_message())
+
+# ----
+
+def my_decorator(func):
+    def wrapper(*args, **kwargs):
+        print("Function Started...")
+        result = func(*args, **kwargs)
+        print("Function Finished...")
+        return result
     return wrapper
 
 
-@uppercase_decorator
-def get_message():
-    return "hello python"
+@my_decorator
+def calculate_sum(a, b):
+    return a + b
 
 
-print(get_message())
-
-
-
-
+print(calculate_sum(10, 20))
 
 
 
