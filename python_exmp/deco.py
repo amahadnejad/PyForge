@@ -182,14 +182,21 @@
 
 # ----
 
+# def logger(func):
+#     def wrapper(*args, **kwargs):
+#         print("Function Starts...")
+#         result = func(*args, **kwargs)
+#         print("Function Completed...")
+#         return result
+
+    # return wrapper
 
 
+# @logger
+# def calculate(a, b):
+#     print(a + b)
 
 
-
-
-
-
-
+# calculate(10, 20)
 
 
