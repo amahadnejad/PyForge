@@ -31,16 +31,30 @@
 # print(file2.closed)
 
 # ----
-try:
-    with open("files/python.txt", 'r') as file:
-        print("Hi From The Block")
-        raise ValueError("Somthing Went Wrong!")
 
-except ValueError:
-    print("An Error Occurred!")
+# try:
+#     with open("files/python.txt", 'r') as file:
+#         print("Hi From The Block")
+#         raise ValueError("Somthing Went Wrong!")
 
-print(file.closed)
+# except ValueError:
+#     print("An Error Occurred!")
 
+# print(file.closed)
+
+# ----
+
+
+class MyContext:
+    def __enter__(self):
+        print("Welcome!")
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        print("Goodbye!")
+
+
+with MyContext():
+    print("I Am Learning Python!")
 
 
 
