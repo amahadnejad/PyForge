@@ -390,10 +390,20 @@ from functools import wraps
 
 # ----
 
+# def my_decorator(func):
+#     def wrapper():
+#         print("Starting...")
+#         result = func()
+#         return result
+#
+#     return wrapper
 
 
+# @my_decorator
+# def get_number():
+#     return 100
 
 
+# print(get_number())
 
-
-
+# ----
