@@ -23,11 +23,9 @@
 
 # ----
 
+with open("files/first.txt", 'r') as file1, open("files/second.txt", 'r') as file2:
+    data1 = file1.read()
+    data2 = file2.read()
 
-
-
-
-
-
-
-
+print(file1.closed)
+print(file2.closed)
