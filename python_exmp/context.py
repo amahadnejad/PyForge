@@ -45,16 +45,32 @@
 # ----
 
 
-class MyContext:
-    def __enter__(self):
-        print("Welcome!")
+# class MyContext:
+#     def __enter__(self):
+#         print("Welcome!")
 
-    def __exit__(self, exc_type, exc_val, exc_tb):
-        print("Goodbye!")
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("Goodbye!")
 
 
-with MyContext():
-    print("I Am Learning Python!")
+# with MyContext():
+#     print("I Am Learning Python!")
+
+# ----
+
+# class FileContext:
+#     def __enter__(self):
+#         return "File Opened!"
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("File Closed!")
+
+
+# with FileContext() as status:
+#     print(status)
+
+# ----
+
 
 
 
