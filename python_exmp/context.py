@@ -156,22 +156,40 @@
 
 # ----
 
-class ErrorHandler:
+# class ErrorHandler:
+#     def __enter__(self):
+#         print("Entering...")
+#         return self
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("Exiting...")
+    #     return True
+
+
+# with ErrorHandler():
+#     print('Working!')
+#     raise ZeroDivisionError("Cannot Divide By Zero!")
+
+# print("Program Still Running")
+
+
+# ----
+
+class DatabaseManager:
     def __enter__(self):
-        print("Entering...")
+        print("Database Connected!")
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        print("Exiting...")
-        return True
+        try:
+            print("Operation Successfull!")
+        except ValueError:
+            print("An Error Occurred!")
+        print("Database DisConnected!")
 
 
-with ErrorHandler():
-    print('Working!')
-    raise ZeroDivisionError("Cannot Divide By Zero!")
-
-print("Program Still Running")
-
+with DatabaseManager():
+    print("Working...")
 
 
 
