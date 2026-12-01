@@ -124,6 +124,23 @@
 # ----
 
 
+# class FileManager:
+#     def __enter__(self):
+#         print("File Opened!")
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("File Closed!")
+
+
+# with FileManager() as file:
+#     print("Working With File!")
+
+# ----
+
+
+
+
+
 
 
 
