@@ -96,16 +96,35 @@
 # ----
 
 
-class DatabaseConnection:
-    def __enter__(self):
-        print("Database Connected!")
+# class DatabaseConnection:
+#     def __enter__(self):
+#         print("Database Connected!")
 
-    def __exit__(self, exc_type, exc_val, exc_tb):
-        print("Database DisConnected!")
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("Database DisConnected!")
 
 
-with DatabaseConnection():
-    print("Executing Query!")
+# with DatabaseConnection():
+#     print("Executing Query!")
+
+# ----
+
+# class TimerContext:
+#     def __enter__(self):
+#         print("Timer Started!")
+#         return 10
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("Timer Finished!")
+
+
+# with TimerContext() as second:
+#     print(second)
+
+# ----
+
+
+
 
 
 
