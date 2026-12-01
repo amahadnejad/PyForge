@@ -78,10 +78,25 @@
 
 # ----
 
-with open("files/learning.txt", 'r') as file:
-    content = file.read()
+# with open("files/learning.txt", 'r') as file:
+#     content = file.read()
 
-print(content)
+# print(content)
+
+# ----
+
+# try:
+#     with open('files/unknown.txt', 'r') as file:
+#         content = file.read()
+#     print(content)
+
+# except FileNotFoundError:
+#     print("File Not Found!")
+
+# ----
+
+
+
 
 
 
