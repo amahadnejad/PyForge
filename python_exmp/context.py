@@ -137,21 +137,41 @@
 
 # ----
 
-class FileManager:
+# class FileManager:
+#     def __enter__(self):
+#         print("File Opened!")
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("File Closed!")
+
+
+# with FileManager() as file:
+#     try:
+#         print("Working With File!")
+#         raise ValueError("Something Went Wrong!")
+
+    # except ValueError:
+    #     print("Error Handled!")
+
+
+# ----
+
+class ErrorHandler:
     def __enter__(self):
-        print("File Opened!")
+        print("Entering...")
+        return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        print("File Closed!")
+        print("Exiting...")
+        return True
 
 
-with FileManager() as file:
-    try:
-        print("Working With File!")
-        raise ValueError("Something Went Wrong!")
+with ErrorHandler():
+    print('Working!')
+    raise ZeroDivisionError("Cannot Divide By Zero!")
 
-    except ValueError:
-        print("Error Handled!")
+print("Program Still Running")
+
 
 
 
