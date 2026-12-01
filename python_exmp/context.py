@@ -137,8 +137,21 @@
 
 # ----
 
+class FileManager:
+    def __enter__(self):
+        print("File Opened!")
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        print("File Closed!")
 
 
+with FileManager() as file:
+    try:
+        print("Working With File!")
+        raise ValueError("Something Went Wrong!")
+
+    except ValueError:
+        print("Error Handled!")
 
 
 
