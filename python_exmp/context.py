@@ -23,9 +23,30 @@
 
 # ----
 
-with open("files/first.txt", 'r') as file1, open("files/second.txt", 'r') as file2:
-    data1 = file1.read()
-    data2 = file2.read()
+# with open("files/first.txt", 'r') as file1, open("files/second.txt", 'r') as file2:
+#     data1 = file1.read()
+#     data2 = file2.read()
 
-print(file1.closed)
-print(file2.closed)
+# print(file1.closed)
+# print(file2.closed)
+
+# ----
+try:
+    with open("files/python.txt", 'r') as file:
+        print("Hi From The Block")
+        raise ValueError("Somthing Went Wrong!")
+
+except ValueError:
+    print("An Error Occurred!")
+
+print(file.closed)
+
+
+
+
+
+
+
+
+
+
