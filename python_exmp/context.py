@@ -78,6 +78,14 @@
 
 # ----
 
+with open("files/learning.txt", 'r') as file:
+    content = file.read()
+
+print(content)
+
+
+
+
 
 
 
