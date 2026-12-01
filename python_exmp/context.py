@@ -181,11 +181,11 @@ class DatabaseManager:
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        try:
+        if exc_type is None:
             print("Operation Successfull!")
-        except ValueError:
+        else:
             print("An Error Occurred!")
-        print("Database DisConnected!")
+        print("Database Disconnected!")
 
 
 with DatabaseManager():
