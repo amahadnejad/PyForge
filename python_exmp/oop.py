@@ -190,31 +190,53 @@
 
 # ----
 
-class Car:
-    def move(self):
-        print("Car Is Driving!")
+# class Car:
+#     def move(self):
+#         print("Car Is Driving!")
 
 
-class Boat:
-    def move(self):
-        print("Boat Is Sailing!")
+# class Boat:
+#     def move(self):
+#         print("Boat Is Sailing!")
 
 
-class Plane:
-    def move(self):
-        print("Plane Is Flying!")
+# class Plane:
+#     def move(self):
+#         print("Plane Is Flying!")
 
 
-def action(obj):
-    obj.move()
+# def action(obj):
+#     obj.move()
 
 
-c1 = Car()
-b1 = Boat()
-p1 = Plane()
-action(c1)
-action(b1)
-action(p1)
+# c1 = Car()
+# b1 = Boat()
+# p1 = Plane()
+# action(c1)
+# action(b1)
+# action(p1)
+
+
+# ----
+
+class Shape:
+    def area(self):
+        pass
+
+
+class Rectangle(Shape):
+    def area(self):
+        length = 5
+        width = 3
+        return length * width
+
+
+r1 = Rectangle()
+print(r1.area())
+
+
+
+
 
 
 
