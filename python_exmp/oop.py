@@ -80,28 +80,41 @@
 
 # ----
 
-class Person:
-    def __init__(self, name):
-        self.name = name
+# class Person:
+#     def __init__(self, name):
+#         self.name = name
 
-    def introduce(self):
-        print(f"Hi I Am {self.name}")
-
-
-class Student(Person):
-    def __init__(self, name, grade):
-        super().__init__(name)
-        self.grade = grade
-
-    def show_grade(self):
-        print(f'{self.name}: {self.grade}')
+    # def introduce(self):
+    #     print(f"Hi I Am {self.name}")
 
 
-s1 = Student("Ali", 20)
-s1.introduce()
-s1.show_grade()
+# class Student(Person):
+#     def __init__(self, name, grade):
+#         super().__init__(name)
+#         self.grade = grade
+
+    # def show_grade(self):
+    #     print(f'{self.name}: {self.grade}')
 
 
+# # s1 = Student("Ali", 20)
+# # s1.introduce()
+# s1.show_grade()
+
+# ----
+
+class Animal:
+    def make_sound(self):
+        print("Animal Makes a Sound!")
+
+
+class Dog(Animal):
+    def make_sound(self):
+        print("Woof!")
+
+
+dog = Dog()
+dog.make_sound()
 
 
 
