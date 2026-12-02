@@ -190,6 +190,31 @@
 
 # ----
 
+class Car:
+    def move(self):
+        print("Car Is Driving!")
+
+
+class Boat:
+    def move(self):
+        print("Boat Is Sailing!")
+
+
+class Plane:
+    def move(self):
+        print("Plane Is Flying!")
+
+
+def action(obj):
+    obj.move()
+
+
+c1 = Car()
+b1 = Boat()
+p1 = Plane()
+action(c1)
+action(b1)
+action(p1)
 
 
 
