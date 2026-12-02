@@ -219,20 +219,64 @@
 
 # ----
 
-class Shape:
-    def area(self):
-        pass
+# class Shape:
+#     def area(self):
+#         pass
 
 
-class Rectangle(Shape):
-    def area(self):
-        length = 5
-        width = 3
-        return length * width
+# class Rectangle(Shape):
+#     def area(self):
+#         length = 5
+#         width = 3
+#         return length * width
 
 
-r1 = Rectangle()
-print(r1.area())
+# r1 = Rectangle()
+# print(r1.area())
+
+# ----
+
+# class Bird:
+#     def fly(self):
+#         print("Flying...")
+
+
+# class Airplane:
+#     def fly(self):
+#         print("Flying...")
+
+
+# def start_flying(obj):
+#     obj.fly()
+
+
+# start_flying(Bird())
+# start_flying(Airplane())
+
+# ----
+
+# class Cpu:
+#     def process(self):
+#         print("CPU Is Processing!")
+
+
+# class Computer:
+#     def __init__(self):
+#         self.cpu = Cpu()
+
+    # def run(self):
+    #     self.cpu.process()
+
+
+# camputer = Computer()
+# camputer.run()
+
+
+
+
+
+
+
 
 
 
