@@ -3,15 +3,41 @@
 """
 
 
-class Book:
-    def __init__(self, title, author):
-        self.title = title
-        self.author = author
+# class Book:
+#     def __init__(self, title, author):
+#         self.title = title
+#         self.author = author
 
-    def show_info(self):
-        print(f"{self.title} by {self.author}")
+    # def show_info(self):
+    #     print(f"{self.title} by {self.author}")
 
 
-book = Book("Hobbit", 'Tolkein')
-book.show_info()
+# book = Book("Hobbit", 'Tolkein')
+# book.show_info()
+
+# ----
+
+# class Employee:
+#     company = "Microsoft"
+
+    # def __init__(self, name):
+    #     self.name = name
+
+
+# e1 = Employee('Ali')
+# e2 = Employee('Reza')
+# print(f"{e1.name} at {e1.company}")
+# print(f"{e2.name} at {e2.company}")
+
+# ----
+
+
+
+
+
+
+
+
+
+
 
