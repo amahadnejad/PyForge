@@ -103,18 +103,40 @@
 
 # ----
 
-class Animal:
-    def make_sound(self):
-        print("Animal Makes a Sound!")
+# class Animal:
+#     def make_sound(self):
+#         print("Animal Makes a Sound!")
 
 
-class Dog(Animal):
-    def make_sound(self):
-        print("Woof!")
+# class Dog(Animal):
+#     def make_sound(self):
+#         print("Woof!")
 
 
-dog = Dog()
-dog.make_sound()
+# dog = Dog()
+# dog.make_sound()
+
+# ----
+
+# class Person:
+#     def introduce(self):
+#         print("I Am a Person!")
+
+
+# class Student(Person):
+#     def introduce(self):
+#         super().introduce()
+#         print("I Am a Student!")
+
+
+# st1 = Student()
+# st1.introduce()
+
+# ----
+
+
+
+
 
 
 
