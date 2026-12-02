@@ -50,29 +50,35 @@
 
 # ----
 
-class Student:
-    student_count = 0
+# class Student:
+#     student_count = 0
 
-    def __init__(self, name):
-        self.name = name
-        Student.student_count += 1
+    # def __init__(self, name):
+    #     self.name = name
+    #     Student.student_count += 1
 
-    @classmethod
-    def show_count(cls):
-        print(cls.student_count)
-
-
-s1 = Student('Amir')
-s2 = Student('Ali')
-s3 = Student('Hadi')
-
-Student.show_count()
+    # @classmethod
+    # def show_count(cls):
+    #     print(cls.student_count)
 
 
+# s1 = Student('Amir')
+# s2 = Student('Ali')
+# s3 = Student('Hadi')
+
+# Student.show_count()
+
+# ----
+
+# class Calculator:
+#     @staticmethod
+#     def add(a, b):
+#         return a + b
 
 
+# print(Calculator.add(10, 20))
 
-
+# ----
 
 
 
