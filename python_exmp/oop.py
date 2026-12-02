@@ -151,6 +151,33 @@
 # ----
 
 
+# class Camera:
+#     def take_photo(self):
+#         print('Taking a Photo!')
+
+
+# class Phone:
+#     def make_call(self):
+#         print("Making a Call!")
+
+
+# class SmartPhone(Camera, Phone):
+#     pass
+
+
+# sp = SmartPhone()
+# sp.make_call()
+# sp.take_photo()
+
+# ----
+
+
+
+
+
+
+
+
 
 
 
