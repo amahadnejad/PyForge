@@ -80,8 +80,26 @@
 
 # ----
 
+class Person:
+    def __init__(self, name):
+        self.name = name
+
+    def introduce(self):
+        print(f"Hi I Am {self.name}")
 
 
+class Student(Person):
+    def __init__(self, name, grade):
+        super().__init__(name)
+        self.grade = grade
+
+    def show_grade(self):
+        print(f'{self.name}: {self.grade}')
+
+
+s1 = Student("Ali", 20)
+s1.introduce()
+s1.show_grade()
 
 
 
