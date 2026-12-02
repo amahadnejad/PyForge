@@ -171,11 +171,24 @@
 
 # ----
 
+# class Bird:
+#     def make_sound(self):
+#         print("Tweet!")
 
 
+# class Cow:
+#     def make_sound(self):
+#         print('Moo!')
 
 
+# bird = Bird()
+# bird.make_sound()
 
+# cow = Cow()
+# cow.make_sound()
+
+
+# ----
 
 
 
