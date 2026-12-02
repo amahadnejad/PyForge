@@ -48,6 +48,35 @@
 # account.deposit(500)
 # account.show_balance()
 
+# ----
+
+class Student:
+    student_count = 0
+
+    def __init__(self, name):
+        self.name = name
+        Student.student_count += 1
+
+    @classmethod
+    def show_count(cls):
+        print(cls.student_count)
+
+
+s1 = Student('Amir')
+s2 = Student('Ali')
+s3 = Student('Hadi')
+
+Student.show_count()
+
+
+
+
+
+
+
+
+
+
 
 
 
