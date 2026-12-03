@@ -29,3 +29,14 @@
 
 # ----
 
+# words = ["hello", 'python', 'world', 'code']
+# result = [word.upper() for word in words]
+# print(result)
+
+# ----
+
+
+
+
+
+
