@@ -96,13 +96,17 @@
 
 # Dictionary Comprehension
 
-numbers = [1, 2, 3, 4, 5, 6]
-result = {i: i**2 for i in numbers}
-print(result)
+# numbers = [1, 2, 3, 4, 5, 6]
+# result = {i: i**2 for i in numbers}
+# print(result)
 
+# ----
 
+# numbers = [10, 15, 20, 25, 30, 35, 40]
+# result = {i: i * 3 for i in numbers if i > 20}
+# print(result)
 
-
+# ----
 
 
 
