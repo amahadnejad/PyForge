@@ -66,10 +66,22 @@
 
 # ----
 
-# numbers = {i ** 3 for i in range(1, 21) if i % 3 == 0}
+# numbers = {i ** 3 for i in range(1, 21) if i % 2 == 0}
 # print(numbers)
 
 # ----
+
+# words = ['python', 'django', 'java', 'go', 'flask', 'c']
+# result = {word.upper() for word in words if len(word) > 3}
+# print(result)
+
+# ----
+
+
+
+
+
+
 
 
 
