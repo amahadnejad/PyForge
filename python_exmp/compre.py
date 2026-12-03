@@ -83,6 +83,18 @@
 
 # ----
 
+# matrix = [
+#     [10, 20, 30],
+#     [20, 40, 50, ],
+#     [30, 60, 70],
+# ]
+
+# result = {num for row in matrix for num in row if num > 30}
+# print(result)
+
+# ----
+
+
 
 
 
