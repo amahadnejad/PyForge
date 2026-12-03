@@ -12,6 +12,20 @@
 
 # ----
 
+# results = [i ** 2 for i in range(1, 21) if i > 10]
+# print(results)
 
+# ----
 
+# matrix = [[1, 2], [3, 4], [5, 6]]
+# result = [num for row in matrix for num in row]
+# print(result)
+
+# ----
+
+# numbers = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+# result = [num for row in numbers for num in row]
+# print(result)
+
+# ----
 
