@@ -77,10 +77,11 @@
 
 # ----
 
+# numbers = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+# result = {i for i in numbers if i > 20 and i % 5 == 0}
+# print(result)
 
-
-
-
+# ----
 
 
 
