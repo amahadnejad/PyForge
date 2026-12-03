@@ -35,7 +35,11 @@
 
 # ----
 
+# words = ["python", 'java', 'go', 'django', 'c']
+# result = [i for i in words if len(i) > 3]
+# print(result)
 
+# ----
 
 
 
