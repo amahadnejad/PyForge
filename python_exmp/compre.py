@@ -207,6 +207,14 @@
 
 # ----
 
+# even_squares = (i ** 2 for i in range(1, 16) if i % 2 == 0)
+# results = list(even_squares)
+# print(max(results))
+# print(min(results))
+
+# ----
+
+
 
 
 
