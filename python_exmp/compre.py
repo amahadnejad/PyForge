@@ -114,6 +114,26 @@
 
 # ----
 
+# student = {
+#     'Ali': 18,
+#     'Reza': 12,
+#     'Sara': 20,
+#     'Amir': 9,
+#     'Mina': 16,
+# }
+
+# result = {i: j for i, j in student.items() if j >= 15}
+# print(result)
+
+# ----
+
+
+
+
+
+
+
+
 
 
 
