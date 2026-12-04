@@ -108,5 +108,17 @@
 
 # ----
 
+# words = ['apple', 'banana', 'orange', 'kiwi', 'grape']
+# result = {i: len(i) for i in words}
+# print(result)
+
+# ----
+
+
+
+
+
+
+
 
 
