@@ -214,14 +214,35 @@
 
 # ----
 
-numbers = (i ** 2 for i in range(1, 31) if i % 3 == 0)
-result = list(numbers)
-print(f"-> {result}")
-print(f"Sum: {sum(result)}")
-print(f"Max: {max(result)}")
-print(f"Min: {min(result)}")
-
+# numbers = (i ** 2 for i in range(1, 31) if i % 3 == 0)
+# result = list(numbers)
+# print(f"-> {result}")
+# print(f"Sum: {sum(result)}")
+# print(f"Max: {max(result)}")
+# print(f"Min: {min(result)}")
 
 # ----
+
+students = [
+    {'name': "Ali", "score": 18},
+    {'name': "Sara", "score": 15},
+    {'name': "Reza", "score": 20},
+    {'name': "Mina", "score": 12},
+    {'name': "Arman", "score": 17},
+    {'name': "Neda", "score": 15},
+]
+
+# result = [i['name'] for i in students if i['score'] > 15]
+# print(result)
+
+# ----
+
+
+
+
+
+
+
+
 
 
