@@ -127,13 +127,20 @@
 
 # ----
 
+# products = {
+#     "Laptop": 1000,
+#     "Phone": 500,
+#     "Tablet": 300,
+#     "Monitor": 400,
+# }
 
+# result = {
+#     name: price * 1.2 for name, price in products.items()
+# }
 
+# print(result)
 
-
-
-
-
+# ----
 
 
 
