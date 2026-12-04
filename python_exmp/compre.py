@@ -201,9 +201,11 @@
 
 # ----
 
+# even_check = (i % 2 == 0 for i in range(1, 11))
+# print(any(even_check))
+# print(all(even_check))
 
-
-
+# ----
 
 
 
