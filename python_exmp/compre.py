@@ -242,8 +242,8 @@ students = [
 
 # ----
 
-
-
+new_students = {i['name']: i['score'] for i in students}
+print(new_students)
 
 
 
