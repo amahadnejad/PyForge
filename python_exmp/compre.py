@@ -214,10 +214,14 @@
 
 # ----
 
+numbers = (i ** 2 for i in range(1, 31) if i % 3 == 0)
+result = list(numbers)
+print(f"-> {result}")
+print(f"Sum: {sum(result)}")
+print(f"Max: {max(result)}")
+print(f"Min: {min(result)}")
 
 
-
-
-
+# ----
 
 
