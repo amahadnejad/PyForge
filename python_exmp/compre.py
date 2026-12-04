@@ -237,6 +237,12 @@ students = [
 
 # ----
 
+# unique_scores = {i['score'] for i in students}
+# print(unique_scores)
+
+# ----
+
+
 
 
 
