@@ -142,7 +142,18 @@
 
 # ----
 
+# students = {
+#     'Ali': 18,
+#     'Reza': 12,
+#     'Sara': 20,
+#     'Amir': 9,
+#     'Mina': 16
+# }
 
+# result = {key: 'Passed' if value >= 10 else "Failed" for key, value in students.items()}
+# print(result)
+
+# ----
 
 
 
