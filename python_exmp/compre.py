@@ -155,15 +155,41 @@
 
 # ----
 
-multiplication_table = {
-    x: {
-        y: x * y
-        for y in range(1, 4)
-    }
-    for x in range(1, 4)
-}
+# multiplication_table = {
+#     x: {
+#         y: x * y
+#         for y in range(1, 4)
+#     }
+#     for x in range(1, 4)
+# }
 
-print(multiplication_table)
+# print(multiplication_table)
+
+# ----
+# Generator Expression
+
+# numbers = (x * 2 for x in range(5))
+# print(numbers)
+# print(next(numbers))
+# print(next(numbers))
+# print(next(numbers))
+# print(next(numbers))
+# print(next(numbers))
+
+# ----
+
+numbers = (i ** 2 for i in range(1, 11))
+print(next(numbers))
+print(next(numbers))
+print(next(numbers))
+
+
+
+
+
+
+
+
 
 
 
