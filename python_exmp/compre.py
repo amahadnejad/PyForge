@@ -178,10 +178,16 @@
 
 # ----
 
-numbers = (i ** 2 for i in range(1, 11))
-print(next(numbers))
-print(next(numbers))
-print(next(numbers))
+# numbers = (i ** 2 for i in range(1, 11))
+# print(next(numbers))
+# print(next(numbers))
+# print(next(numbers))
+
+# ----
+
+odd_numbers = (i ** 3 for i in range(1, 20) if i % 2 != 0)
+for number in odd_numbers:
+    print(number, end=' ')
 
 
 
