@@ -242,8 +242,16 @@ students = [
 
 # ----
 
-new_students = {i['name']: i['score'] for i in students}
-print(new_students)
+# new_students = {i['name']: i['score'] for i in students}
+# print(new_students)
+
+# ----
+
+scores = [12, 18, 15, 20, 17, 9, 19, 14]
+
+passed_scores = (i for i in scores if i >= 17)
+for i in passed_scores:
+    print(i, end=' ')
 
 
 
