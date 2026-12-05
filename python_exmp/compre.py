@@ -223,14 +223,14 @@
 
 # ----
 
-students = [
-    {'name': "Ali", "score": 18},
-    {'name': "Sara", "score": 15},
-    {'name': "Reza", "score": 20},
-    {'name': "Mina", "score": 12},
-    {'name': "Arman", "score": 17},
-    {'name': "Neda", "score": 15},
-]
+# students = [
+#     {'name': "Ali", "score": 18},
+#     {'name': "Sara", "score": 15},
+#     {'name': "Reza", "score": 20},
+#     {'name': "Mina", "score": 12},
+#     {'name': "Arman", "score": 17},
+#     {'name': "Neda", "score": 15},
+# ]
 
 # result = [i['name'] for i in students if i['score'] > 15]
 # print(result)
@@ -247,16 +247,32 @@ students = [
 
 # ----
 
-scores = [12, 18, 15, 20, 17, 9, 19, 14]
+# scores = [12, 18, 15, 20, 17, 9, 19, 14]
 
-passed_scores = (i for i in scores if i >= 17)
-for i in passed_scores:
+# passed_scores = (i for i in scores if i >= 17)
+# for i in passed_scores:
+#     print(i, end=' ')
+
+# ----
+
+students = [
+    {"name": "Ali", "score": 18, "course": "Python"},
+    {"name": "Sara", "score": 15, "course": "Django"},
+    {"name": "Reza", "score": 20, "course": "Python"},
+    {"name": "Mina", "score": 17, "course": "HTML"},
+    {"name": "Nima", "score": 14, "course": "Django"},
+]
+
+passed_students = [i['name'] for i in students if i['score'] >= 17]
+print(passed_students)
+
+courses = {i['course'] for i in students}
+print(courses)
+
+passed_students2 = {i['name']: i['score'] for i in students if i['score'] >= 17}
+print(passed_students2)
+
+result = (i['score'] for i in students if i['score'] >= 17)
+for i in result:
     print(i, end=' ')
-
-
-
-
-
-
-
 
