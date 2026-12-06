@@ -21,9 +21,10 @@
 
 # ----
 
+# result = lambda text: len(text)
+# print(result("Python"))
 
-
-
+# ----
 
 
 
