@@ -75,9 +75,17 @@
 
 # ----
 
-prices = [100, 200, 300, 400, 500]
-result = list(map(lambda x: x * 1.2, prices))
+# prices = [100, 200, 300, 400, 500]
+# result = list(map(lambda x: x * 1.2, prices))
+# print(result)
+
+# ----
+
+numbers = [12, 25, 30, 45, 50, 63, 70]
+result = list(filter(lambda x: x > 30, numbers))
 print(result)
+
+
 
 
 
