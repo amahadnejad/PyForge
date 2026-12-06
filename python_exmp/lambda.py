@@ -31,6 +31,9 @@
 
 # ----
 
+# is_positive = lambda number: True if number > 0 else False
+# print(is_positive(5))
+# print(is_positive(-3))
 
-
+# ----
 
