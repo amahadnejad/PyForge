@@ -44,10 +44,11 @@
 
 # ----
 
+numbers = [3, 8, 12, 15, 20, 23, 30]
+check = list(filter(lambda number: number > 15, numbers))
+print(check)
 
-
-
-
+# ----
 
 
 
