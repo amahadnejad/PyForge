@@ -10,6 +10,14 @@
 
 # ----
 
+# result = lambda number: "Even" if number % 2 == 0 else "Odd"
+# print(result(10))
+# print(result(7))
+
+# ----
+
+
+
 
 
 
