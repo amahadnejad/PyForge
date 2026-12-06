@@ -87,10 +87,30 @@
 
 # ----
 
-numbers = [2, 5, 8, 11, 14, 17, 20]
-even_numbers = list(filter(lambda x: x % 2 == 0, numbers))
-result = list(map(lambda x: x ** 2, even_numbers))
-print(result)
+# numbers = [2, 5, 8, 11, 14, 17, 20]
+# even_numbers = list(filter(lambda x: x % 2 == 0, numbers))
+# result = list(map(lambda x: x ** 2, even_numbers`))
+# print(result)
+
+# ----
+
+# people = [
+#     {"name": "Ali", "age": 25},
+#     {"name": "Sara", "age": 19},
+#     {"name": "Reza", "age": 30},
+#     {"name": "Amir", "age": 22},
+# ]
+
+# result = sorted(people, key=lambda x: x['age'], reverse=True)
+# print(result)
+
+# ----
+
+
+
+
+
+
 
 
 
