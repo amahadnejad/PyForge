@@ -63,17 +63,21 @@
 
 # ----
 
-students = [
-    ("Ali", 18),
-    ("Reza", 15),
-    ("Sara", 20),
-    ("Amir", 17),
-]
+# students = [
+#     ("Ali", 18),
+#     ("Reza", 15),
+#     ("Sara", 20),
+#     ("Amir", 17),
+# ]
 
-students.sort(key=lambda student: student[1], reverse=True)
-print(students)
+# students.sort(key=lambda student: student[1], reverse=True)
+# print(students)
 
+# ----
 
+prices = [100, 200, 300, 400, 500]
+result = list(map(lambda x: x * 1.2, prices))
+print(result)
 
 
 
