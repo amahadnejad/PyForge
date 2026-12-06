@@ -81,10 +81,16 @@
 
 # ----
 
-numbers = [12, 25, 30, 45, 50, 63, 70]
-result = list(filter(lambda x: x > 30, numbers))
-print(result)
+# numbers = [12, 25, 30, 45, 50, 63, 70]
+# result = list(filter(lambda x: x > 30, numbers))
+# print(result)
 
+# ----
+
+numbers = [2, 5, 8, 11, 14, 17, 20]
+even_numbers = list(filter(lambda x: x % 2 == 0, numbers))
+result = list(map(lambda x: x ** 2, even_numbers))
+print(result)
 
 
 
