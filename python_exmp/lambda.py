@@ -50,9 +50,33 @@
 
 # ----
 
-numbers = [2, 5, 8, 1, 14, 17, 20]
-even_numbers = filter(lambda number: number % 2 == 0, numbers)
-result = list(map(lambda number: number * 2, even_numbers))
-print(result)
+# numbers = [2, 5, 8, 1, 14, 17, 20]
+# even_numbers = filter(lambda number: number % 2 == 0, numbers)
+# result = list(map(lambda number: number * 2, even_numbers))
+# print(result)
 
 # ----
+
+# numbers = [5, 2, 9, 1, 7]
+# numbers.sort(key=lambda x: x)
+# print(numbers)
+
+# ----
+
+students = [
+    ("Ali", 18),
+    ("Reza", 15),
+    ("Sara", 20),
+    ("Amir", 17),
+]
+
+students.sort(key=lambda student: student[1], reverse=True)
+print(students)
+
+
+
+
+
+
+
+
