@@ -44,11 +44,15 @@
 
 # ----
 
-numbers = [3, 8, 12, 15, 20, 23, 30]
-check = list(filter(lambda number: number > 15, numbers))
-print(check)
+# numbers = [3, 8, 12, 15, 20, 23, 30]
+# check = list(filter(lambda number: number > 15, numbers))
+# print(check)
 
 # ----
 
+numbers = [2, 5, 8, 1, 14, 17, 20]
+even_numbers = filter(lambda number: number % 2 == 0, numbers)
+result = list(map(lambda number: number * 2, even_numbers))
+print(result)
 
-
+# ----
