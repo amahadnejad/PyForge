@@ -26,5 +26,11 @@
 
 # ----
 
+# uppercase = lambda word: word.upper()
+# print(uppercase("pyforge"))
+
+# ----
+
+
 
 
