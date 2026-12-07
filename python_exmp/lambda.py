@@ -112,10 +112,21 @@
 
 # ----
 
-prices = [100, 200, 350, 500, 800]
-result = list(map(lambda x: x * 1.1, prices))
-print(result)
+# prices = [100, 200, 350, 500, 800]
+# result = list(map(lambda x: x * 1.1, prices))
+# print(result)
 
+# ----
+
+products = [
+    {'name': 'Laptop', 'price': 2500},
+    {'name': 'Phone', 'price': 1200},
+    {'name': 'Monitor', 'price': 800},
+    {'name': 'Keyboard', 'price': 150},
+]
+
+result = max(products, key=lambda x: x['price'])
+print(result)
 
 
 
