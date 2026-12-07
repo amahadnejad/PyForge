@@ -106,8 +106,9 @@
 
 # ----
 
-
-
+numbers = [12, 7, 25, 30, 9, 18, 41, 50]
+result = list(filter(lambda x: x > 20, numbers))
+print(result)
 
 
 
