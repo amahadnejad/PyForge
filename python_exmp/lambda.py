@@ -106,13 +106,15 @@
 
 # ----
 
-numbers = [12, 7, 25, 30, 9, 18, 41, 50]
-result = list(filter(lambda x: x > 20, numbers))
+# numbers = [12, 7, 25, 30, 9, 18, 41, 50]
+# result = list(filter(lambda x: x > 20, numbers))
+# print(result)
+
+# ----
+
+prices = [100, 200, 350, 500, 800]
+result = list(map(lambda x: x * 1.1, prices))
 print(result)
-
-
-
-
 
 
 
