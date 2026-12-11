@@ -118,17 +118,32 @@
 
 # ----
 
-products = [
-    {'name': 'Laptop', 'price': 2500},
-    {'name': 'Phone', 'price': 1200},
-    {'name': 'Monitor', 'price': 800},
-    {'name': 'Keyboard', 'price': 150},
-]
+# products = [
+#     {'name': 'Laptop', 'price': 2500},
+#     {'name': 'Phone', 'price': 1200},
+#     {'name': 'Monitor', 'price': 800},
+#     {'name': 'Keyboard', 'price': 150},
+# ]
 
-result = max(products, key=lambda x: x['price'])
-print(result)
+# result = max(products, key=lambda x: x['price'])
+# print(result)
 
+# ----
 
+# people = [
+#     {"name": "Ali", 'age': 25},
+#     {"name": "Sara", 'age': 19},
+#     {"name": "Reza", 'age': 32},
+#     {"name": "Mina", 'age': 22},
+# ]
+
+# result = sorted(
+#     people,
+#     key=lambda x: x['age'], reverse=True
+# )
+# print(result)
+
+# ----
 
 
 
