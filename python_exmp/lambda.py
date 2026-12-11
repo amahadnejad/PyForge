@@ -145,5 +145,17 @@
 
 # ----
 
+# numbers = [12, 5, 18, 7, 24, 9, 30, 11]
+# result = filter(lambda x: x > 10 and x % 2 == 0, numbers)
+# print(list(result))
+
+# ----
+
+
+
+
+
+
+
 
 
