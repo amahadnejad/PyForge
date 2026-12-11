@@ -151,11 +151,9 @@
 
 # ----
 
-prices = [100, 250, 400, 550, 800]
-result = list(map(lambda x: x * 1.15, prices))
-print(result)
+# prices = [100, 250, 400, 550, 800]
+# result = list(map(lambda x: x * 1.15, prices))
+# print(result)
 
-
-
-
+# ----
 
