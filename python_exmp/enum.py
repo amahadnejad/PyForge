@@ -36,7 +36,10 @@
 
 # ----
 
-
+scores = [15, 18, 12, 20, 17, 9, 19]
+for index, item in enumerate(scores, start=1):
+    if item >= 17:
+        print(f"{index}: {item}")
 
 
 
