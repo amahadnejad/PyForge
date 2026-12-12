@@ -49,15 +49,31 @@
 
 # ----
 
-users = {
-    "Ali": 25,
-    "Sara": 22,
-    "Reza": 28,
-    "Amir": 24,
-}
+# users = {
+#     "Ali": 25,
+#     "Sara": 22,
+#     "Reza": 28,
+#     "Amir": 24,
+# }
 
-for index, (name, age) in enumerate(users.items(), start=1):
-    print(f"{index}) {name} : {age}")
+# for index, (name, age) in enumerate(users.items(), start=1):
+#     print(f"{index}) {name} : {age}")
+
+# ----
+
+# students = [
+#     ["Ali", 18],
+#     ["Sara", 20],
+#     ["Reza", 16],
+#     ["Amir", 19]
+# ]
+
+# for index, (name, score) in enumerate(students, start=1):
+#     if score >= 18:
+#         print(f"{index}) {name}: {score}")
+
+# ----
+
 
 
 
