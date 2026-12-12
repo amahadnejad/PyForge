@@ -16,12 +16,22 @@
 
 # ----
 
-courses = {'Python', 'Django', 'HTML', 'CSS', 'JavaScript'}
-for index, item in enumerate(courses):
-    if len(item) > 4:
-        print(f"{index + 1}: {item}")
+# courses = {'Python', 'Django', 'HTML', 'CSS', 'JavaScript'}
+# for index, item in enumerate(courses):
+#     if len(item) > 4:
+#         print(f"{index + 1}: {item}")
 
 # ----
+
+# students = ["Ali", "Reza", "Sara", "Amir", "Nima"]
+# for index, item in enumerate(students):
+#     if item[0] == "A":
+#         print(f"{index}: {item}")
+
+# ----
+
+
+
 
 
 
