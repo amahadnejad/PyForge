@@ -16,9 +16,12 @@
 
 # ----
 
+courses = {'Python', 'Django', 'HTML', 'CSS', 'JavaScript'}
+for index, item in enumerate(courses):
+    if len(item) > 4:
+        print(f"{index + 1}: {item}")
 
-
-
+# ----
 
 
 
