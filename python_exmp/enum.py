@@ -30,8 +30,11 @@
 
 # ----
 
+# products = ["Laptop", "Mouse", "Keyboard", "Monitor"]
+# for index, item in enumerate(products, start=10):
+#     print(f"{index}: {item}")
 
-
+# ----
 
 
 
