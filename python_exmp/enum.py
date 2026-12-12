@@ -43,9 +43,21 @@
 
 # ----
 
-language = "Python"
-for index, item in enumerate(language, start=1):
-    print(f"{index}: {item}")
+# language = "Python"
+# for index, item in enumerate(language, start=1):
+#     print(f"{index}: {item}")
+
+# ----
+
+users = {
+    "Ali": 25,
+    "Sara": 22,
+    "Reza": 28,
+    "Amir": 24,
+}
+
+for index, (name, age) in enumerate(users.items(), start=1):
+    print(f"{index}) {name} : {age}")
 
 
 
