@@ -73,5 +73,9 @@
 
 # ----
 
+subjects = ["Python", "Django", "Javascripts"]
+scores = [18, 20, 16]
 
+result = dict(zip(subjects, scores))
+print(result)
 
