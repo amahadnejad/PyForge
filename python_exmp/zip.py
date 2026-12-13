@@ -16,9 +16,12 @@
 
 # ----
 
+# keys = ["name", "age", "city"]
+# values = ["Ali", 22, "Tehran"]
+# result = zip(keys, values)
+# print(dict(result))  # Convert Zip To Dict
 
-
-
+# ----
 
 
 
