@@ -73,9 +73,22 @@
 
 # ----
 
-subjects = ["Python", "Django", "Javascripts"]
-scores = [18, 20, 16]
+# subjects = ["Python", "Django", "Javascripts"]
+# scores = [18, 20, 16]
 
-result = dict(zip(subjects, scores))
-print(result)
+# result = dict(zip(subjects, scores))
+# print(result)
+
+# ----
+
+students = ["Ali", 'Sara', "Reza", "Amir"]
+scores = [18, 15, 20, 17]
+
+for student, score in zip(students, scores):
+    if score >= 18:
+        print(f"{student}: {score}")
+
+
+
+
 
