@@ -23,10 +23,13 @@
 
 # ----
 
+# names = ["Ali", "Sara", "Reza", "Amir"]
+# scores = [18, 20, 15]
 
+# for name, score in zip(names, scores):
+#     print(f"{name}: {score}")
 
-
-
+# ----
 
 
 
