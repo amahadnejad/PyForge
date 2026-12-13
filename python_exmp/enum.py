@@ -74,13 +74,19 @@
 
 # ----
 
-names = ["Ali", "Sara", "Reza", "Amir"]
-scores = [18, 20, 15, 19]
+# names = ["Ali", "Sara", "Reza", "Amir"]
+# scores = [18, 20, 15, 19]
 
-for index, (name, score) in enumerate(zip(names, scores), start=1):
-    print(f"{index}) {name}: {score}")
+# for index, (name, score) in enumerate(zip(names, scores), start=1):
+#     print(f"{index}) {name}: {score}")
 
+# ----
 
+# numbers = [10, 20, 30, 40, 50]
+# for index, item in enumerate(numbers[::-1], start=1):
+#     print(f"{index}: {item}")
+
+# ----
 
 
 
