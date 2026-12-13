@@ -1,9 +1,28 @@
 # Zip Functions
 
-products = ["Laptop", "Mouse", "Keyboard"]
-prices = [800, 20, 50]
-for product, price in zip(products, prices):
-    print(f"{product}: {price}")
+# products = ["Laptop", "Mouse", "Keyboard"]
+# prices = [800, 20, 50]
+# for product, price in zip(products, prices):
+#     print(f"{product}: {price}")
+
+# ----
+
+# names = ["Ali", "Sara", "Reza"]
+# ages = [22, 25, 20]
+# cities = ["Tehran", "Shiraz", "Tabriz"]
+
+# for name, age, city in zip(names, ages, cities):
+#     print(f"{name}: {age} at {city}")
+
+# ----
+
+
+
+
+
+
+
+
 
 
 
