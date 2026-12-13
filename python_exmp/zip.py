@@ -38,11 +38,18 @@
 
 # ----
 
-names = ["ALi", "Sara", "Reza"]
-ages = [22, 25, 20]
+# names = ["ALi", "Sara", "Reza"]
+# ages = [22, 25, 20]
+# print(list(zip(names, ages)))
 
-print(list(zip(names, ages)))
+# ----
 
+# names = ["Ali", "Sara", "Reza", "Amir"]
+# scores = [15, 19, 12, 20]
+
+# for name, score in zip(names, scores):
+#     if score >= 18:
+#         print(f"{name}: {score}")
 
 
 
