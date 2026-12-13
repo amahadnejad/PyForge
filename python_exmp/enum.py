@@ -88,10 +88,19 @@
 
 # ----
 
-word = "Python"
+# word = "Python"
 
-for index, letter in enumerate(word, start=1):
-    print(f"{index}: {letter}")
+# for index, letter in enumerate(word, start=1):
+#     print(f"{index}: {letter}")
+
+# ----
+
+numbers = [12, 7, 25, 8, 30, 15, 42]
+for index, item in enumerate(numbers, start=1):
+    if item > 15:
+        print(f"{index}: {item}")
+
+
 
 
 
