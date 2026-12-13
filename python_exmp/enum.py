@@ -114,11 +114,38 @@
 
 # ----
 
-name = ["Ali", "Sara", "Reza", "Mina"]
-scores = [18, 20, 15, 19]
+# name = ["Ali", "Sara", "Reza", "Mina"]
+# scores = [18, 20, 15, 19]
 
-for index, (name, score) in enumerate(zip(name, scores), start=1):
-    print(f"{index} - {name} : {score}")
+# for index, (name, score) in enumerate(zip(name, scores), start=1):
+#     print(f"{index} - {name} : {score}")
+
+# ----
+
+# students = {
+#     "Ali": 18,
+#     "Sara": 20,
+#     "Reza": 15,
+#     "Mina": 19,
+# }
+
+# for index, (name, score) in enumerate(students.items(), start=1):
+#     print(f"{index}. {name} - {score}")
+
+# ----
+
+# numbers = [12, 7, 24, 9, 18, 5, 30]
+
+# for index, item in enumerate(numbers, start=1):
+#     if item % 2 == 0:
+#         print(f"{index}) {item}")
+
+# ----
+
+languages = ["Python", "java", "Javascripts", 'C++', "Django"]
+for index, item in enumerate(languages, start=1):
+    if len(item) > 4:
+        print(f"{index}: {item}")
 
 
 
