@@ -62,4 +62,16 @@
 
 # ----
 
+# data = [("Ali", 22),
+#         ("Sara", 25),
+#         ("Reza", 20)
+#         ]
+
+# names, ages = zip(*data)
+# print(names)
+# print(ages)
+
+# ----
+
+
 
