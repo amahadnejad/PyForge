@@ -102,15 +102,26 @@
 
 # ----
 
-students = {
-    "Ali": 18,
-    "Sara": 20,
-    "Reza": 15,
-    "Mina": 19,
-}
+# students = {
+#     "Ali": 18,
+#     "Sara": 20,
+#     "Reza": 15,
+#     "Mina": 19,
+# }
 
-for index, (name, score) in enumerate(students.items(), start=1):
-    print(f"{index}: {name} - {score}")
+# for index, (name, score) in enumerate(students.items(), start=1):
+#     print(f"{index}: {name} - {score}")
+
+# ----
+
+name = ["Ali", "Sara", "Reza", "Mina"]
+scores = [18, 20, 15, 19]
+
+for index, (name, score) in enumerate(zip(name, scores), start=1):
+    print(f"{index} - {name} : {score}")
+
+
+
 
 
 
