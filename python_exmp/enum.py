@@ -95,14 +95,22 @@
 
 # ----
 
-numbers = [12, 7, 25, 8, 30, 15, 42]
-for index, item in enumerate(numbers, start=1):
-    if item > 15:
-        print(f"{index}: {item}")
+# numbers = [12, 7, 25, 8, 30, 15, 42]
+# for index, item in enumerate(numbers, start=1):
+#     if item > 15:
+#         print(f"{index}: {item}")
 
+# ----
 
+students = {
+    "Ali": 18,
+    "Sara": 20,
+    "Reza": 15,
+    "Mina": 19,
+}
 
-
+for index, (name, score) in enumerate(students.items(), start=1):
+    print(f"{index}: {name} - {score}")
 
 
 
