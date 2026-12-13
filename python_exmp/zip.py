@@ -51,9 +51,15 @@
 #     if score >= 18:
 #         print(f"{name}: {score}")
 
+# ----
 
+# names = ["Ali", "Sara", "Reza"]
+# ages = [22, 25, 20]
+# jobs = ["Developer", "Designer", "Programmer"]
 
+# for name, age, job in zip(names, ages, jobs):
+#     print(f"{name}: {age} - {job}")
 
-
+# ----
 
 
