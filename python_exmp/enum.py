@@ -88,5 +88,12 @@
 
 # ----
 
+word = "Python"
+
+for index, letter in enumerate(word, start=1):
+    print(f"{index}: {letter}")
+
+
+
 
 
