@@ -38,4 +38,15 @@
 
 # ----
 
+names = ["ALi", "Sara", "Reza"]
+ages = [22, 25, 20]
+
+print(list(zip(names, ages)))
+
+
+
+
+
+
+
 
