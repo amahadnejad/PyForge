@@ -70,6 +70,22 @@
 
 # ----
 
+# users = [
+#     {"name": "Ali", "active": True},
+#     {"name": "Sara", "active": True},
+#     {"name": "Reza", "active": False},
+# ]
+
+# result = any(i["active"] for i in users)
+# result2 = all(i['active'] for i in users)
+# print(result)
+# print(result2)
+
+# ----
+
+
+
+
 
 
 
