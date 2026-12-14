@@ -24,9 +24,20 @@
 # result = any(score > 19 for score in scores)
 # result2 = all(score > 10 for score in scores)
 # print(result)
-# print(result)
+# print(result2)
 
 # ----
+
+# users = ["Ali", "Reza", "", "Sara"]
+
+# result = any(name == "" for name in users)
+# result2 = all(name != "" for name in users)
+# print(result)
+# print(result2)
+
+# ----
+
+
 
 
 
