@@ -32,12 +32,18 @@
 
 # ----
 
-numbers = ["10", "20", "30", "40", "50"]
-result = map(lambda x: int(x), numbers)
-print(list(result))
+# numbers = ["10", "20", "30", "40", "50"]
+# result = map(lambda x: int(x), numbers)
+# print(list(result))
 
+# ----
+# -> filter
 
+# numbers = [3, 8, 12, 15, 20, 25, 30, 33]
+# result = filter(lambda x: x % 2 == 0, numbers)
+# print(list(result))
 
+# ----
 
 
 
