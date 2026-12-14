@@ -8,9 +8,18 @@
 
 # ----
 
-numbers = [3, 5, 7, 9, 11]
-result = map(lambda x: x * 3, numbers)
-print(list(result))
+# numbers = [3, 5, 7, 9, 11]
+# result = map(lambda x: x * 3, numbers)
+# print(list(result))
 
 # ----
+
+# words = ["python", "django", "java", "html"]
+# result = map(lambda x: x.upper(), words)
+# print(list(result))
+
+# ----
+
+
+
 
