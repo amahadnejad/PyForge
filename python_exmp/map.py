@@ -1,0 +1,16 @@
+"""
+    Map & Filter
+"""
+
+# numbers = [2, 4, 6, 8]
+# result = map(lambda x: x * 2, numbers)
+# print(list(result))
+
+# ----
+
+numbers = [3, 5, 7, 9, 11]
+result = map(lambda x: x * 3, numbers)
+print(list(result))
+
+# ----
+
