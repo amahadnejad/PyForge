@@ -46,13 +46,21 @@
 
 # ----
 
-scores = [18, 15, 20, 17, 19]
-result = any(score < 10 for score in scores)
-result2 = all(score >= 15 for score in scores)
-print(result)
-print(result2)
+# scores = [18, 15, 20, 17, 19]
+# result = any(score < 10 for score in scores)
+# result2 = all(score >= 15 for score in scores)
+# print(result)
+# print(result2)
 
+# ----
 
+# passwords = ["python123", "django456", "", "backend789"]
+# result = any(password == "" for password in passwords)
+# result2 = all(password == "" for password in passwords)
+# print(result)
+# print(result2)
+
+# ----
 
 
 
