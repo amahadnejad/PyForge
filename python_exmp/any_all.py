@@ -83,9 +83,16 @@
 
 # ----
 
+orders = [
+    {"product": "Laptop", "paid": True},
+    {"product": "Mouse", "paid": True},
+    {"product": "Keyboard", "paid": False},
+    {"product": "Monitor", "paid": True},
+]
 
-
-
-
+result = any(i['paid'] for i in orders)
+result2 = all(i['paid'] for i in orders)
+print(result)
+print(result2)
 
 
