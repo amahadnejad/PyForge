@@ -45,5 +45,14 @@
 
 # ----
 
+# languages = ["Python", "Go", "Java", "JavaScripts", "C", "Django"]
+# result = filter(lambda x: len(x) > 4, languages)
+# print(list(result))
+
+# ----
+
+
+
+
 
 
