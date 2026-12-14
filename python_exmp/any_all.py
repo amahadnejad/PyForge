@@ -62,6 +62,14 @@
 
 # ----
 
+# numbers = [12, 18, 24, 30, 36]
+# result = any(i > 30 for i in numbers)
+# result2 = all(i % 2 == 0 for i in numbers)
+# print(result)
+# print(result2)
+
+# ----
+
 
 
 
