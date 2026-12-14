@@ -81,12 +81,40 @@
 
 # ----
 
-students = ["Ali", 'Sara', "Reza", "Amir"]
-scores = [18, 15, 20, 17]
+# students = ["Ali", 'Sara', "Reza", "Amir"]
+# scores = [18, 15, 20, 17]
 
-for student, score in zip(students, scores):
-    if score >= 18:
-        print(f"{student}: {score}")
+# for student, score in zip(students, scores):
+#     if score >= 18:
+#         print(f"{student}: {score}")
+
+# ----
+
+# students = ["Ali", "Reza", "Sara", "Mina"]
+# scores = [15, 19, 17, 20]
+
+# for student, score in zip(students, scores):
+#     if score >= 18:
+#         print(f"{student}: {score}")
+
+# ----
+
+# students = ["Ali", "Sara", "Reza"]
+# scores = [16, 19, 14]
+# cities = ["Tehran", "Shiraz", "Tabriz"]
+
+# for student, score, city in zip(students, scores, cities):
+#     if score > 15:
+#         print(f"{student}: {score} - {city}")
+
+# ----
+
+products = ["laptop", "Mouse", "Keyboard"]
+prices = [1200, 25, 75]
+
+result = dict(zip(products, prices))
+print(result)
+
 
 
 
