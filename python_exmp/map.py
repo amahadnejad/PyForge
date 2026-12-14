@@ -69,6 +69,16 @@
 
 # ----
 
+students = [
+    {"name": "Ali", "score": 18},
+    {"name": "Sara", "score": 14},
+    {"name": "Amir", "score": 20},
+    {"name": "Reza", "score": 12},
+    {"name": "Mina", "score": 19},
+]
+
+result = filter(lambda x: x['score'] >= 18, students)
+print(list(result))
 
 
 
