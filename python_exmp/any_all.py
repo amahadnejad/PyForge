@@ -1,0 +1,32 @@
+"""
+    any() & all()
+"""
+
+# numbers = [2, 4, 6, 9]
+# result = any(num > 5 for num in numbers)
+# print(result)
+
+# ----
+
+# scores = [12, 14, 17, 19, 10]
+# result = any(num > 18 for num in scores)
+# print(result)
+
+# ----
+
+# ages = [20, 25, 18, 30, 22]
+# result = all(age >= 18 for age in ages)
+# print(result)
+
+# ----
+
+# scores = [15, 18, 20, 12, 19]
+# result = any(score > 19 for score in scores)
+# result2 = all(score > 10 for score in scores)
+# print(result)
+# print(result)
+
+# ----
+
+
+
