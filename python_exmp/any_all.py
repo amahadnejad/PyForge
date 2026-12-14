@@ -37,13 +37,20 @@
 
 # ----
 
-products = [True, True, False, True]
+# products = [True, True, False, True]
 
-result = any(item for item in products)
-result2 = all(item for item in products)
+# result = any(item for item in products)
+# result2 = all(item for item in products)
+# print(result)
+# print(result2)
+
+# ----
+
+scores = [18, 15, 20, 17, 19]
+result = any(score < 10 for score in scores)
+result2 = all(score >= 15 for score in scores)
 print(result)
 print(result2)
-
 
 
 
