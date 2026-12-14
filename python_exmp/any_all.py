@@ -37,6 +37,15 @@
 
 # ----
 
+products = [True, True, False, True]
+
+result = any(item for item in products)
+result2 = all(item for item in products)
+print(result)
+print(result2)
+
+
+
 
 
 
