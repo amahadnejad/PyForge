@@ -20,8 +20,18 @@
 
 # ----
 
-words = ["Python", "Django", "Java", "JavaScript"]
-result = map(lambda x: len(x), words)
+# words = ["Python", "Django", "Java", "JavaScript"]
+# result = map(lambda x: len(x), words)
+# print(list(result))
+
+# ----
+
+prices = [100, 250, 400, 550]
+result = map(lambda x: round(x * 1.1, 2), prices)
 print(list(result))
+
+
+
+
 
 
