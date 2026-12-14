@@ -51,7 +51,9 @@
 
 # ----
 
-
+scores = [12, 18, 15, 20, 9, 17, 14, 19]
+result = filter(lambda x: x >= 17, scores)
+print(list(result))
 
 
 
