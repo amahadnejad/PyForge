@@ -26,8 +26,14 @@
 
 # ----
 
-prices = [100, 250, 400, 550]
-result = map(lambda x: round(x * 1.1, 2), prices)
+# prices = [100, 250, 400, 550]
+# result = map(lambda x: round(x * 1.1, 2), prices)
+# print(list(result))
+
+# ----
+
+numbers = ["10", "20", "30", "40", "50"]
+result = map(lambda x: int(x), numbers)
 print(list(result))
 
 
