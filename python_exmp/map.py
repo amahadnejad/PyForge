@@ -20,6 +20,8 @@
 
 # ----
 
-
+words = ["Python", "Django", "Java", "JavaScript"]
+result = map(lambda x: len(x), words)
+print(list(result))
 
 
