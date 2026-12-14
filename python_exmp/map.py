@@ -62,3 +62,14 @@
 # print(list(result))
 
 # ----
+
+# numbers = [-10, 5, -3, 8, -20, 15, 0, 7]
+# result = filter(lambda x: x < 0, numbers)
+# print(list(result))
+
+# ----
+
+
+
+
+
