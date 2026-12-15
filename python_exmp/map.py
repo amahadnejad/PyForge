@@ -94,4 +94,19 @@
 
 # ----
 
+languages = [
+    "Python",
+    "Java",
+    "javaScripts",
+    "Go",
+    "Django",
+    "C"
+]
+
+result = filter(lambda x: len(x) > 5, languages)
+print(list(result))
+
+
+
+
 
