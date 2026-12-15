@@ -108,11 +108,22 @@
 
 # ----
 
-numbers = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
-result = filter(lambda x: x > 20 and x % 2 == 0, numbers)
+# numbers = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+# result = filter(lambda x: x > 20 and x % 2 == 0, numbers)
+# print(list(result))
+
+# ----
+
+students = [
+    ("Ali", 18),
+    ("Reza", 14),
+    ("Sara", 20),
+    ("Amir", 16),
+    ("Mina", 19),
+]
+
+result = filter(lambda x: x[1] >= 17, students)
 print(list(result))
-
-
 
 
 
