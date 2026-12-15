@@ -127,16 +127,30 @@
 
 # ----
 
-employees = [
-    {"name": "Ali", "age": 25, "salary": 3000},
-    {"name": "Sara", "age": 30, "salary": 5000},
-    {"name": "Reza", "age": 22, "salary": 2500},
-    {"name": "Mina", "age": 28, "salary": 4500},
-    {"name": "Amir", "age": 35, "salary": 6000},
+# employees = [
+#     {"name": "Ali", "age": 25, "salary": 3000},
+#     {"name": "Sara", "age": 30, "salary": 5000},
+#     {"name": "Reza", "age": 22, "salary": 2500},
+#     {"name": "Mina", "age": 28, "salary": 4500},
+#     {"name": "Amir", "age": 35, "salary": 6000},
+# ]
+
+# result = filter(lambda x: x['age'] > 25 and x['salary'] >= 4500, employees)
+# print(list(result))
+
+# ----
+
+students = [
+    {"name": "Ali", "scores": {"Python": 19}},
+    {"name": "Sara", "scores": {"Python": 16}},
+    {"name": "Reza", "scores": {"Python": 20}},
+    {"name": "Mina", "scores": {"Python": 17}},
 ]
 
-result = filter(lambda x: x['age'] > 25 and x['salary'] >= 4500, employees)
+result = filter(lambda x: x['scores']['Python'] > 18, students)
 print(list(result))
+
+# ----
 
 
 
