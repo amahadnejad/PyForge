@@ -152,11 +152,15 @@
 
 # ----
 
-numbers = [5, 12, 15, 20, 25, 30, 35, 40, 45, 50]
-result = filter(lambda x: x > 20 and x % 2 == 0, numbers)
+# numbers = [5, 12, 15, 20, 25, 30, 35, 40, 45, 50]
+# result = filter(lambda x: x > 20 and x % 2 == 0, numbers)
+# print(list(result))
+
+# ----
+
+words = ["Python", "Java", "Django", "Go", "JavaScripts", "C"]
+result = filter(lambda x: len(x) > 4, words)
 print(list(result))
-
-
 
 
 
