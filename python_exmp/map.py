@@ -69,17 +69,29 @@
 
 # ----
 
-students = [
-    {"name": "Ali", "score": 18},
-    {"name": "Sara", "score": 14},
-    {"name": "Amir", "score": 20},
-    {"name": "Reza", "score": 12},
-    {"name": "Mina", "score": 19},
-]
+# students = [
+#     {"name": "Ali", "score": 18},
+#     {"name": "Sara", "score": 14},
+#     {"name": "Amir", "score": 20},
+#     {"name": "Reza", "score": 12},
+#     {"name": "Mina", "score": 19},
+# ]
 
-result = filter(lambda x: x['score'] >= 18, students)
-print(list(result))
+# result = filter(lambda x: x['score'] >= 18, students)
+# print(list(result))
 
+# ----
 
+# products = [
+#     {"name": "Laptop", "price": 1200},
+#     {"name": "Mouse", "price": 50},
+#     {"name": "Keyboard", "price": 150},
+#     {"name": "Monitor", "price": 300},
+# ]
+
+# result = filter(lambda x: x['price'] > 100, products)
+# print(list(result))
+
+# ----
 
 
