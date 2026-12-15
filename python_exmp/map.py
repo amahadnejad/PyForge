@@ -140,17 +140,24 @@
 
 # ----
 
-students = [
-    {"name": "Ali", "scores": {"Python": 19}},
-    {"name": "Sara", "scores": {"Python": 16}},
-    {"name": "Reza", "scores": {"Python": 20}},
-    {"name": "Mina", "scores": {"Python": 17}},
-]
+# students = [
+#     {"name": "Ali", "scores": {"Python": 19}},
+#     {"name": "Sara", "scores": {"Python": 16}},
+#     {"name": "Reza", "scores": {"Python": 20}},
+#     {"name": "Mina", "scores": {"Python": 17}},
+# ]
 
-result = filter(lambda x: x['scores']['Python'] > 18, students)
-print(list(result))
+# result = filter(lambda x: x['scores']['Python'] > 18, students)
+# print(list(result))
 
 # ----
+
+numbers = [5, 12, 15, 20, 25, 30, 35, 40, 45, 50]
+result = filter(lambda x: x > 20 and x % 2 == 0, numbers)
+print(list(result))
+
+
+
 
 
 
