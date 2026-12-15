@@ -158,9 +158,21 @@
 
 # ----
 
-words = ["Python", "Java", "Django", "Go", "JavaScripts", "C"]
-result = filter(lambda x: len(x) > 4, words)
-print(list(result))
+# words = ["Python", "Java", "Django", "Go", "JavaScripts", "C"]
+# result = filter(lambda x: len(x) > 4, words)
+# print(list(result))
+
+# ----
+
+# products = [
+#     {"name": "Laptop", 'price': 1200, "stock": 5},
+#     {"name": "Mouse", 'price': 25, "stock": 20},
+#     {"name": "KeyBoard", 'price': 80, "stock": 0},
+#     {"name": "Monitor", 'price': 300, "stock": 8},
+# ]
+
+# result = filter(lambda x: x['price'] > 100 and x['stock'] > 0, products)
+# print(list(result))
 
 
 
