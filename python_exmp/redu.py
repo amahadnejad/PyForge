@@ -83,11 +83,17 @@ from functools import reduce
 
 # ----
 
-numbers = [42, 15, 8, 63, 27, 4, 19]
-result = reduce(lambda x, y: min(x, y), numbers)
-print(result)
+# numbers = [42, 15, 8, 63, 27, 4, 19]
+# result = reduce(lambda x, y: min(x, y), numbers)
+# print(result)
 
+# ----
 
+# numbers = [2, 3, 4, 5]
+# result = reduce(lambda x, y: x * y, numbers)
+# print(result)
+
+# ----
 
 
 
