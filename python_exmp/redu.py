@@ -58,10 +58,15 @@ from functools import reduce
 
 # ----
 
-numbers = [10, 15, 20, 25, 30, 35]
-result = reduce(lambda x, y: x + y if y % 2 == 0 else x, numbers, 0)
-print(result)
+# numbers = [10, 15, 20, 25, 30, 35]
+# result = reduce(lambda x, y: x + y if y % 2 == 0 else x, numbers, 0)
+# print(result)
 
+# ----
+
+numbers = [10, 25, 30, 15, 45, 5, 50]
+result = reduce(lambda x, y: x + y if y > 20 else x, numbers, 0)
+print(result)
 
 
 
