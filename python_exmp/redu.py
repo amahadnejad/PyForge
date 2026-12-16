@@ -34,9 +34,20 @@ from functools import reduce
 
 # ----
 
-prices = [120, 250, 80, 150, 300]
-result = reduce(lambda x, y: x + y, prices)
-print(result)
+# prices = [120, 250, 80, 150, 300]
+# result = reduce(lambda x, y: x + y, prices)
+# print(result)
+
+# ----
+
+# words = ['Python', 'Django', 'Java']
+# result = reduce(lambda x, y: x + len(y), words, 0)
+# print(result)
+
+# ----
+
+
+
 
 
 
