@@ -38,10 +38,10 @@
 
 # ----
 
+# scores = (17, 12, 20, 15, 19, 10)
+# result = sorted(scores, reverse=True)
+# print(result)
 
-
-
-
-
+# ----
 
 
