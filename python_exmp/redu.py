@@ -46,9 +46,9 @@ from functools import reduce
 
 # ----
 
-
-
-
+scores = [18, 15, 20, 17, 19]
+result = reduce(lambda x, y: x + y, scores)
+print(result)
 
 
 
