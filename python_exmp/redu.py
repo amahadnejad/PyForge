@@ -28,10 +28,15 @@ from functools import reduce
 
 # ----
 
-numbers = [35, 12, 89, 4, 56, 21]
-result = reduce(lambda x, y: min(x, y), numbers)
-print(result)
+# numbers = [35, 12, 89, 4, 56, 21]
+# result = reduce(lambda x, y: min(x, y), numbers)
+# print(result)
 
+# ----
+
+prices = [120, 250, 80, 150, 300]
+result = reduce(lambda x, y: x + y, prices)
+print(result)
 
 
 
