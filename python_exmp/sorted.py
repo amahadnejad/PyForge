@@ -44,4 +44,10 @@
 
 # ----
 
+# numbers = {45, 12, 78, 5, 34, 21}
+# result = sorted(numbers)
+# print(result)
+
+# ----
+
 
