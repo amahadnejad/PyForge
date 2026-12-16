@@ -95,5 +95,8 @@ from functools import reduce
 
 # ----
 
+words = ['Python', 'Django', 'Java']
+result = reduce(lambda x, y: x + len(y), words, 0)
+print(result)
 
 
