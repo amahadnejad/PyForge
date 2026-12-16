@@ -28,6 +28,9 @@ from functools import reduce
 
 # ----
 
+numbers = [35, 12, 89, 4, 56, 21]
+result = reduce(lambda x, y: min(x, y), numbers)
+print(result)
 
 
 
