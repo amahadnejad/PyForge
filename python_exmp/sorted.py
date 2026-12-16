@@ -56,12 +56,12 @@
 
 # ----
 
+# words = ['Python', 'AI', 'Django', 'Code', 'Programming']
+# result = sorted(words, key=len)
+# print(result)
+
+# ----
+
 words = ['Python', 'AI', 'Django', 'Code', 'Programming']
-result = sorted(words, key=len)
+result = sorted(words, key=len, reverse=True)
 print(result)
-
-
-
-
-
-
