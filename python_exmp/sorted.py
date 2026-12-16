@@ -14,12 +14,17 @@
 
 # ----
 
-names = ['Zahra', 'ALi', 'Reza', 'Amir', "Sara"]
-result = sorted(names)
-print(result)
+# names = ['Zahra', 'ALi', 'Reza', 'Amir', "Sara"]
+# result = sorted(names)
+# print(result)
 
 # ----
 
+# names = ['Zahra', 'Ali', 'Reza', 'Amir', 'Sara']
+# result = sorted(names, reverse=True)
+# print(result)
+
+# ----
 
 
 
