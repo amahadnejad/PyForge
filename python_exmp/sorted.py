@@ -56,6 +56,12 @@
 
 # ----
 
+words = ['Python', 'AI', 'Django', 'Code', 'Programming']
+result = sorted(words, key=len)
+print(result)
+
+
+
 
 
 
