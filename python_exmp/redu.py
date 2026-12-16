@@ -64,10 +64,18 @@ from functools import reduce
 
 # ----
 
-numbers = [10, 25, 30, 15, 45, 5, 50]
-result = reduce(lambda x, y: x + y if y > 20 else x, numbers, 0)
-print(result)
+# numbers = [10, 25, 30, 15, 45, 5, 50]
+# result = reduce(lambda x, y: x + y if y > 20 else x, numbers, 0)
+# print(result)
 
+# ----
+
+# scores = [18, 15, 20, 17, 19]
+# result = reduce(lambda x, y: x + y, scores)
+# print(result)
+# print("Avg: ", result / len(scores))
+
+# ----
 
 
 
