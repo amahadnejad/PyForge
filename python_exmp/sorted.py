@@ -26,5 +26,12 @@
 
 # ----
 
+numbers = [5, 2, 8, 2, 9, 5, 1, 8]
+result = sorted(numbers)
+print(result)
+
+# ----
+
+
 
 
