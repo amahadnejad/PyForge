@@ -58,6 +58,11 @@ from functools import reduce
 
 # ----
 
+numbers = [10, 15, 20, 25, 30, 35]
+result = reduce(lambda x, y: x + y if y % 2 == 0 else x, numbers, 0)
+print(result)
+
+
 
 
 
