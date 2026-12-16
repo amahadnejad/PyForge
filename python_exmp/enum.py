@@ -142,7 +142,7 @@
 
 # ----
 
-languages = ["Python", "java", "Javascripts", 'C++', "Django"]
+languages = ["Python", "java", "JavaScripts", 'C++', "Django"]
 for index, item in enumerate(languages, start=1):
     if len(item) > 4:
         print(f"{index}: {item}")

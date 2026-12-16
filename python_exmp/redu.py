@@ -1,0 +1,24 @@
+"""
+    Reduce
+"""
+
+from functools import reduce
+
+# numbers = [1, 2, 3, 4, 5]
+# result = reduce(lambda x, y: x + y, numbers)
+# print(result)
+
+# ----
+
+# numbers = [10, 20, 30, 40, 50]
+# result = reduce(lambda x, y: x + y, numbers)
+# print(result)
+
+# ----
+
+
+
+
+
+
+
