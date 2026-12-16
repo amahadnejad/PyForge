@@ -46,9 +46,18 @@ from functools import reduce
 
 # ----
 
-scores = [18, 15, 20, 17, 19]
-result = reduce(lambda x, y: x + y, scores)
-print(result)
+# scores = [18, 15, 20, 17, 19]
+# result = reduce(lambda x, y: x + y, scores)
+# print(result)
+
+# ----
+
+# words = ["Python", "is", "awesome"]
+# result = reduce(lambda x, y: x + ' ' + y, words)
+# print(result)
+
+# ----
+
 
 
 
