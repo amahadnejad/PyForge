@@ -14,9 +14,11 @@
 
 # ----
 
+names = ['Zahra', 'ALi', 'Reza', 'Amir', "Sara"]
+result = sorted(names)
+print(result)
 
-
-
+# ----
 
 
 
