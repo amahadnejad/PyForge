@@ -26,11 +26,21 @@
 
 # ----
 
-numbers = [5, 2, 8, 2, 9, 5, 1, 8]
-result = sorted(numbers)
-print(result)
+# numbers = [5, 2, 8, 2, 9, 5, 1, 8]
+# result = sorted(numbers)
+# print(result)
 
 # ----
+
+# scores = (17, 12, 20, 15, 19, 10)
+# result = sorted(scores)
+# print(result)
+
+# ----
+
+
+
+
 
 
 
