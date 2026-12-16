@@ -2,9 +2,18 @@
     Sorted()
 """
 
-numbers = [34, 12, 78, 5, 45, 21]
-result = sorted(numbers)
-print(result)
+# numbers = [34, 12, 78, 5, 45, 21]
+# result = sorted(numbers)
+# print(result)
+
+# ---
+
+# numbers = [15, 42, 8, 63, 27, 3]
+# result = sorted(numbers, reverse=True)
+# print(result)
+
+# ----
+
 
 
 
