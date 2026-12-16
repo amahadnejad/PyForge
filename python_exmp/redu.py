@@ -16,9 +16,19 @@ from functools import reduce
 
 # ----
 
-numbers = [2, 3, 4, 5]
-result = reduce(lambda x, y: x * y, numbers)
-print(result)
+# numbers = [2, 3, 4, 5]
+# result = reduce(lambda x, y: x * y, numbers)
+# print(result)
+
+# ----
+
+# numbers = [15, 42, 8, 67, 23]
+# result = reduce(lambda x, y: max(x, y), numbers)
+# print(result)
+
+# ----
+
+
 
 
 
