@@ -86,14 +86,27 @@
 
 # ----
 
-students = [
-    {'name': 'Ali', 'score': 18},
-    {'name': 'Sara', 'score': 20},
-    {'name': 'Reza', 'score': 18},
-    {'name': 'Mina', 'score': 20},
-]
+# students = [
+#     {'name': 'Ali', 'score': 18},
+#     {'name': 'Sara', 'score': 20},
+#     {'name': 'Reza', 'score': 18},
+#     {'name': 'Mina', 'score': 20},
+# ]
 
-result = sorted(students, key=lambda x: (-x['score'], x['name']))
-print(result)
+# result = sorted(students, key=lambda x: (-x['score'], x['name']))
+# print(result)
 
 # ----
+
+products = [
+    {'name': 'Laptop', 'price': 2500},
+    {'name': 'Mouse', 'price': 50},
+    {'name': 'Phone', 'price': 1200},
+    {'name': 'Keyboard', 'price': 150},
+]
+
+result = sorted(products, key=lambda x: x['price'])
+print(result)
+
+
+
