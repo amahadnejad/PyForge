@@ -62,6 +62,24 @@
 
 # ----
 
-words = ['Python', 'AI', 'Django', 'Code', 'Programming']
-result = sorted(words, key=len, reverse=True)
+# words = ['Python', 'AI', 'Django', 'Code', 'Programming']
+# result = sorted(words, key=len, reverse=True)
+# print(result)
+
+# ----
+
+students = [
+    {"name": "Ali", "score": 18},
+    {"name": "Sara", "score": 15},
+    {"name": "Reza", "score": 20},
+    {"name": "Mina", "score": 17},
+]
+
+result = sorted(students, key=lambda x: x['score'])
 print(result)
+
+# ----
+
+
+
+
