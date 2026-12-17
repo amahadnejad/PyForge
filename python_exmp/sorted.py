@@ -86,5 +86,14 @@
 
 # ----
 
+students = [
+    {'name': 'Ali', 'score': 18},
+    {'name': 'Sara', 'score': 20},
+    {'name': 'Reza', 'score': 18},
+    {'name': 'Mina', 'score': 20},
+]
 
+result = sorted(students, key=lambda x: (-x['score'], x['name']))
+print(result)
 
+# ----
