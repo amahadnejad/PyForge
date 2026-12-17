@@ -68,18 +68,23 @@
 
 # ----
 
-students = [
-    {"name": "Ali", "score": 18},
-    {"name": "Sara", "score": 15},
-    {"name": "Reza", "score": 20},
-    {"name": "Mina", "score": 17},
-]
+# students = [
+#     {"name": "Ali", "score": 18},
+#     {"name": "Sara", "score": 15},
+#     {"name": "Reza", "score": 20},
+#     {"name": "Mina", "score": 17},
+# ]
 
-result = sorted(students, key=lambda x: x['score'])
-print(result)
+# result = sorted(students, key=lambda x: x['score'])
+# print(result)
 
 # ----
 
+# words = ['Python', 'AI', 'Django', 'Go', 'JavaScripts']
+# result = sorted(words, key=lambda x: len(x), reverse=True)
+# print(result)
+
+# ----
 
 
 
