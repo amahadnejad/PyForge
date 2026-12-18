@@ -87,10 +87,22 @@
 
 # ----
 
+# import os
+# print(os.getcwd())
+# os.chdir('test_folder/')
+# print(os.getcwd())
+
+# ----
+
 import os
-print(os.getcwd())
-os.chdir('test_folder/')
-print(os.getcwd())
+
+folder = 'test_folder'
+filename = 'data.txt'
+
+result = os.path.join(folder, filename)
+print(result)
+
+
 
 
 
