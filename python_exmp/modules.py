@@ -41,8 +41,20 @@
 
 # ----
 
+# import random
 
+# languages = ["Python", "Javascript", 'Java']
+# language = random.choice(languages)
+# print(language)
 
+# ----
+
+# import datetime
+
+# today = datetime.date.today()
+# print(today)
+
+# ----
 
 
 
