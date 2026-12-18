@@ -94,15 +94,20 @@
 
 # ----
 
-import os
+# import os
 
-folder = 'test_folder'
-filename = 'data.txt'
+# folder = 'test_folder'
+# filename = 'data.txt'
 
-result = os.path.join(folder, filename)
-print(result)
+# result = os.path.join(folder, filename)
+# print(result)
 
+# ----
 
+import shutil
+
+shutil.copy('test_folder/source2.txt', 'test_folder/source.txt')
+print('File Copied!')
 
 
 
