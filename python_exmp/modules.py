@@ -34,6 +34,13 @@
 
 # ----
 
+# import random
+
+# colors = ['red', 'blue', 'green']
+# print(random.choice(colors))
+
+# ----
+
 
 
 
