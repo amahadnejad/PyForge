@@ -82,10 +82,15 @@
 
 # ----
 
+# import os
+# print(os.listdir())
+
+# ----
+
 import os
-print(os.listdir())
-
-
+print(os.getcwd())
+os.chdir('test_folder/')
+print(os.getcwd())
 
 
 
