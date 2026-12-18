@@ -22,8 +22,17 @@
 
 # ----
 
-import math as m
-print(m.sqrt(121))
+# import math as m
+# print(m.sqrt(121))
+
+# ----
+
+# import random
+
+# number = random.randint(1, 100)
+# print(number)
+
+# ----
 
 
 
