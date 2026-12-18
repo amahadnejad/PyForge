@@ -15,5 +15,13 @@
 
 # ----
 
+# from math import sqrt, pow
+
+# print(sqrt(64))
+# print(pow(2, 3))
+
+# ----
+
+
 
 
