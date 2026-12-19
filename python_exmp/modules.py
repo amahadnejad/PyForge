@@ -126,9 +126,12 @@
 # print(math.pi)
 
 # ----
+import random
 
-
-
-
+language = ['Python', 'Java', 'C++', 'Javascript']
+print(random.choice(language))
+print(random.randint(1, 100))
+x = [random.randint(1, 100) for i in range(3)]
+print(x)
 
 
