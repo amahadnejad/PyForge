@@ -104,10 +104,19 @@
 
 # ----
 
-import shutil
+# import shutil
 
-shutil.copy('test_folder/source2.txt', 'test_folder/source.txt')
-print('File Copied!')
+# shutil.copy('test_folder/source2.txt', 'test_folder/source.txt')
+# print('File Copied!')
+
+# ----
+
+import sys
+
+print(f"Python Version: {sys.version}")
+print(f"Python Path: {sys.executable}")
+print(f"Arguments: {sys.argv}")
+
 
 
 
