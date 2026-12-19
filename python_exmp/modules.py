@@ -111,11 +111,22 @@
 
 # ----
 
-import sys
+# import sys
 
-print(f"Python Version: {sys.version}")
-print(f"Python Path: {sys.executable}")
-print(f"Arguments: {sys.argv}")
+# print(f"Python Version: {sys.version}")
+# print(f"Python Path: {sys.executable}")
+# print(f"Arguments: {sys.argv}")
+
+# ----
+
+# import math
+
+# print(math.sqrt(144))
+# print(math.factorial(5))
+# print(math.pi)
+
+# ----
+
 
 
 
