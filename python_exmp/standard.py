@@ -59,6 +59,20 @@ from datetime import timedelta
 
 # ----
 
-today = datetime.date.today()
-past_date = today - timedelta(days=15)
-print(past_date)
+# today = datetime.date.today()
+# past_date = today - timedelta(days=15)
+# print(past_date)
+
+# ----
+
+# date1 = datetime.date(2025, 5, 10)
+# date2 = datetime.date(2026, 8, 20)
+
+# print(date1 > date2)
+# print(date1 < date2)
+
+# ----
+
+
+
+
