@@ -73,6 +73,11 @@ from datetime import timedelta
 
 # ----
 
+# birthday = datetime.date(2005, 8, 15)
+# today = datetime.date.today()
 
+# age = today - birthday
+# print(age.days)
 
+# ----
 
