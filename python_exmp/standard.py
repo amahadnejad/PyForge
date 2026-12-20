@@ -3,6 +3,8 @@
 """
 
 import datetime
+from datetime import timedelta
+
 
 # today = datetime.date.today()
 # print(today)
@@ -56,3 +58,7 @@ import datetime
 # print(future)
 
 # ----
+
+today = datetime.date.today()
+past_date = today - timedelta(days=15)
+print(past_date)
