@@ -180,15 +180,20 @@ import time
 
 # ----
 
-now = time.localtime()
+# now = time.localtime()
 
-formatted_time = time.strftime(
-    "Year: %Y | Month: %m | Day: %d",
-    now
-)
-print(formatted_time)
+# formatted_time = time.strftime(
+#     "Year: %Y | Month: %m | Day: %d",
+#     now
+# )
+# print(formatted_time)
 
+# ----
 
+date_string = '2025-08-15'
+parsed_time = time.strptime(date_string, '%Y-%m-%d')
+print(parsed_time)
+print(parsed_time.tm_year)
 
 
 
