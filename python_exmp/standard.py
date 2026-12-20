@@ -102,11 +102,33 @@ from datetime import timedelta
 
 # ----
 
-from datetime import date
+# from datetime import date
 
-my_date = date(2025, 8, 15)
-print(my_date.strftime("%A"))
-print(my_date.strftime("%a"))
+# my_date = date(2025, 8, 15)
+# print(my_date.strftime("%A"))
+# print(my_date.strftime("%a"))
+
+# ----
+
+# from datetime import date
+
+# birthday = date(2008, 3, 20)
+# today = date.today()
+
+# age = today.year - birthday.year
+
+# if (today.month, today.day) < (birthday.month, birthday.day):
+#     age -= 1
+
+# print(age)
+
+# ----
+
+
+
+
+
+
 
 
 
