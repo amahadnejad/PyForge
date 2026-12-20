@@ -12,10 +12,20 @@
 
 # ----
 
-import datetime
+# import datetime
+# birthday = datetime.date(2005, 8, 15)
+# print(birthday)
 
-birthday = datetime.date(2005, 8, 15)
-print(birthday)
+# ----
+# import datetime
+
+# start = datetime.date(2020, 5, 10)
+# end = datetime.date(2026, 12, 20)
+# difference = end - start
+# print(difference)
+
+# ----
+
 
 
 
