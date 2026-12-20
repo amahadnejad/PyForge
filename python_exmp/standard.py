@@ -93,6 +93,16 @@ from datetime import timedelta
 
 # ----
 
+# from datetime import date
+
+# today = date.today()
+# target_date = date(2027, 6, 1)
+# remaining = target_date - today
+# print(remaining.days)
+
+# ----
+
+
 
 
 
