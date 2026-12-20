@@ -140,8 +140,15 @@ from datetime import timedelta
 # Time
 import time
 
-current_time = time.time()
-print(current_time)
+# current_time = time.time()
+# print(current_time)
+
+# ----
+
+print('Starting...')
+time.sleep(5)
+print("Finished!")
+
 
 
 
