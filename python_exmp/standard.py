@@ -42,11 +42,17 @@ import datetime
 
 # ----
 
-date_string = "20/12/2026"
-converted = datetime.datetime.strptime(date_string, "%d/%m/%Y")
-print(converted)
-print(converted.year)
+# date_string = "20/12/2026"
+# converted = datetime.datetime.strptime(date_string, "%d/%m/%Y")
+# print(converted)
+# print(converted.year)
 
+# ----
 
+# from datetime import timedelta
 
+# today = datetime.date.today()
+# future = today + timedelta(days=10)
+# print(future)
 
+# ----
