@@ -145,13 +145,20 @@
 
 # ----
 
-from collections import Counter
+# from collections import Counter
 
-text = 'python programming'
-result = Counter(text)
-print(result)
-print(result.most_common(1))
+# text = 'python programming'
+# result = Counter(text)
+# print(result)
+# print(result.most_common(1))
 
+# ----
+
+import shutil
+
+shutil.copy('test_folder/source.txt', 'test_folder/source2.txt')
+
+print("File Copied Successfully!")
 
 
 
