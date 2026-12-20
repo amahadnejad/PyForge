@@ -123,21 +123,25 @@ from datetime import timedelta
 # print(age)
 
 # ----
-from datetime import date
+# from datetime import date
 
-date1 = date(2025, 8, 15)
-date2 = date(2026, 12, 20)
+# date1 = date(2025, 8, 15)
+# date2 = date(2026, 12, 20)
 
-if date1 > date2:
-    newest = date1
-elif date2 > date1:
-    newest = date2
+# if date1 > date2:
+#     newest = date1
+# elif date2 > date1:
+#     newest = date2
 
-print(f"Newest {newest}")
+# print(f"Newest {newest}")
 
+# ----
 
+# Time
+import time
 
-
+current_time = time.time()
+print(current_time)
 
 
 
