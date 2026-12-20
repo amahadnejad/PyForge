@@ -2,7 +2,7 @@
     Python Standard Library
 """
 
-# import datetime
+import datetime
 
 # today = datetime.date.today()
 # print(today)
@@ -36,8 +36,9 @@
 
 # ----
 
-
-
+today = datetime.date.today()
+formatted = today.strftime("%d/%m/%Y")
+print(formatted)
 
 
 
