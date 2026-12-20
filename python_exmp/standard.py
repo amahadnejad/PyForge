@@ -173,11 +173,20 @@ import time
 
 # ----
 
-utc_time = time.gmtime()
-print(utc_time)
-print(utc_time.tm_year)
-print(utc_time.tm_hour)
+# utc_time = time.gmtime()
+# print(utc_time)
+# print(utc_time.tm_year)
+# print(utc_time.tm_hour)
 
+# ----
+
+now = time.localtime()
+
+formatted_time = time.strftime(
+    "Year: %Y | Month: %m | Day: %d",
+    now
+)
+print(formatted_time)
 
 
 
