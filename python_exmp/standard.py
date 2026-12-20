@@ -12,9 +12,10 @@
 
 # ----
 
+import datetime
 
-
-
+birthday = datetime.date(2005, 8, 15)
+print(birthday)
 
 
 
