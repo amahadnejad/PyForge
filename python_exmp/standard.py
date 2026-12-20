@@ -36,9 +36,16 @@ import datetime
 
 # ----
 
-today = datetime.date.today()
-formatted = today.strftime("%d/%m/%Y")
-print(formatted)
+# today = datetime.date.today()
+# formatted = today.strftime("%d/%m/%Y")
+# print(formatted)
+
+# ----
+
+date_string = "20/12/2026"
+converted = datetime.datetime.strptime(date_string, "%d/%m/%Y")
+print(converted)
+print(converted.year)
 
 
 
