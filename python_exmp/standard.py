@@ -145,11 +145,15 @@ import time
 
 # ----
 
-print('Starting...')
-time.sleep(5)
-print("Finished!")
+# print('Starting...')
+# time.sleep(5)
+# print("Finished!")
 
+# ----
 
+# now = time.time()
+# readable_time = time.ctime(now)
+# print(readable_time)
 
-
+# ----
 
