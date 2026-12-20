@@ -81,3 +81,21 @@ from datetime import timedelta
 
 # ----
 
+# from datetime import datetime
+
+# date_string = "2025-08-15"
+# result = datetime.strptime(date_string, "%Y-%m-%d")
+# print(result)
+# print(result.year)
+# print(result.month)
+# print(result.day)
+# print(result.strftime("%d/%m/%Y"))
+
+# ----
+
+
+
+
+
+
+
