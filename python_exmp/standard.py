@@ -102,8 +102,11 @@ from datetime import timedelta
 
 # ----
 
+from datetime import date
 
-
+my_date = date(2025, 8, 15)
+print(my_date.strftime("%A"))
+print(my_date.strftime("%a"))
 
 
 
