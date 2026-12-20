@@ -165,11 +165,20 @@ import time
 
 # ----
 
-local_time = time.localtime()
-print(local_time)
-print(local_time.tm_hour)
-print(local_time.tm_min)
-print(local_time.tm_sec)
+# local_time = time.localtime()
+# print(local_time)
+# print(local_time.tm_hour)
+# print(local_time.tm_min)
+# print(local_time.tm_sec)
+
+# ----
+
+utc_time = time.gmtime()
+print(utc_time)
+print(utc_time.tm_year)
+print(utc_time.tm_hour)
+
+
 
 
 
