@@ -157,3 +157,14 @@ import time
 
 # ----
 
+current_time = time.localtime()
+print(current_time)
+print(current_time.tm_year)
+print(current_time.tm_mon)
+print(current_time.tm_mday)
+
+
+
+
+
+
