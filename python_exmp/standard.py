@@ -270,11 +270,20 @@ import time
 
 # ----
 
-start = time.perf_counter()
-time.sleep(3)
-end = time.perf_counter()
-duration = end - start
-print(f"Execution Time: {duration:.2f} Seconds")
+# start = time.perf_counter()
+# time.sleep(3)
+# end = time.perf_counter()
+# duration = end - start
+# print(f"Execution Time: {duration:.2f} Seconds")
+
+# ----
+
+current = time.localtime()
+result = time.mktime(current)
+print(f"Timestamp: ", result)
+
+# ----
+
 
 
 
