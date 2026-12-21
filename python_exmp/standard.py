@@ -229,10 +229,17 @@ import time
 
 # ----
 
-now = time.localtime()
-formatted = time.strftime("%Y/%m/%d | %H:%M:%S", now)
-print(formatted)
+# now = time.localtime()
+# formatted = time.strftime("%Y/%m/%d | %H:%M:%S", now)
+# print(formatted)
 
+# ----
+
+date_string = '2025-08-15'
+result = time.strptime(date_string, '%Y-%m-%d')
+print(result.tm_year)
+print(result.tm_mon)
+print(result.tm_mday)
 
 
 
