@@ -16,9 +16,9 @@ import random
 
 # ----
 
-
-
-
+names = ['amir', 'reza', 'ali', 'sara', 'hadi', 'saman', 'majid', 'zahra']
+result = random.sample(names, 3)
+print(result)
 
 
 
