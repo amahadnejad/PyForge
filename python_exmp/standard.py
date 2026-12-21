@@ -290,9 +290,12 @@ import time
 
 # ----
 
+# utc = time.gmtime()
+# local = time.localtime()
+# print("UTC", time.strftime("%Y-%m-%d | %H:%M%S", utc))
+# print("Local", time.strftime("%Y-%m-%d | %H:%M%S", local))
 
-
-
+# ----
 
 
 
