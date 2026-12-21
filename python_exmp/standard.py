@@ -243,15 +243,22 @@ import time
 
 # ----
 
-start = time.time()
-current = time.localtime()
+# start = time.time()
+# current = time.localtime()
 
-result = time.strftime("%Y-%m-%d", current)
-print("Date: ", result)
-time.sleep(2)
+# result = time.strftime("%Y-%m-%d", current)
+# print("Date: ", result)
+# time.sleep(2)
 
-end = time.time()
-print("Execution Time: ", end - start)
+# end = time.time()
+# print("Execution Time: ", end - start)
+
+# ----
+
+current = time.time()
+result = time.ctime(current)
+print(result)
+
 
 
 
