@@ -220,12 +220,20 @@ import time
 
 # ----
 
-current = time.localtime()
-print(current.tm_year)
-print(current.tm_mon)
-print(current.tm_mday)
-print(current.tm_hour)
-print(current.tm_min)
+# current = time.localtime()
+# print(current.tm_year)
+# print(current.tm_mon)
+# print(current.tm_mday)
+# print(current.tm_hour)
+# print(current.tm_min)
+
+# ----
+
+now = time.localtime()
+formatted = time.strftime("%Y/%m/%d | %H:%M:%S", now)
+print(formatted)
+
+
 
 
 
