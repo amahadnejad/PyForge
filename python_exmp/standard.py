@@ -197,14 +197,20 @@ import time
 
 # ----
 
-print(3)
-time.sleep(2)
-print(2)
-time.sleep(2)
-print(1)
-print('Go!')
+# print(3)
+# time.sleep(2)
+# print(2)
+# time.sleep(2)
+# print(1)
+# print('Go!')
 
+# ----
 
+# start = time.time()
+# time.sleep(3)
+# end = time.time()
+# print("Execution Time: ", end - start)
 
+# ----
 
 
