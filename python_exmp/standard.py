@@ -255,10 +255,18 @@ import time
 
 # ----
 
-current = time.time()
-result = time.ctime(current)
-print(result)
+# current = time.time()
+# result = time.ctime(current)
+# print(result)
 
+# ----
+
+date_string = "2026-12-22"
+result = time.strptime(date_string, '%Y-%m-%d')
+print(result)
+print(result.tm_year)
+print(result.tm_mon)
+print(result.tm_mday)
 
 
 
