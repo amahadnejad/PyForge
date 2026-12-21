@@ -261,13 +261,20 @@ import time
 
 # ----
 
-date_string = "2026-12-22"
-result = time.strptime(date_string, '%Y-%m-%d')
-print(result)
-print(result.tm_year)
-print(result.tm_mon)
-print(result.tm_mday)
+# date_string = "2026-12-22"
+# result = time.strptime(date_string, '%Y-%m-%d')
+# print(result)
+# print(result.tm_year)
+# print(result.tm_mon)
+# print(result.tm_mday)
 
+# ----
+
+start = time.perf_counter()
+time.sleep(3)
+end = time.perf_counter()
+duration = end - start
+print(f"Execution Time: {duration:.2f} Seconds")
 
 
 
