@@ -190,10 +190,21 @@ import time
 
 # ----
 
-date_string = '2025-08-15'
-parsed_time = time.strptime(date_string, '%Y-%m-%d')
-print(parsed_time)
-print(parsed_time.tm_year)
+# date_string = '2025-08-15'
+# parsed_time = time.strptime(date_string, '%Y-%m-%d')
+# print(parsed_time)
+# print(parsed_time.tm_year)
+
+# ----
+
+print(3)
+time.sleep(2)
+print(2)
+time.sleep(2)
+print(1)
+print('Go!')
+
+
 
 
 
