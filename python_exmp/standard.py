@@ -278,11 +278,20 @@ import time
 
 # ----
 
-current = time.localtime()
-result = time.mktime(current)
-print(f"Timestamp: ", result)
+# current = time.localtime()
+# result = time.mktime(current)
+# print(f"Timestamp: ", result)
 
 # ----
+
+# print(f"Timezone: {time.timezone}")
+# print(f"Daylight Saving: {time.daylight}")
+# print(f"Timezone Names: {time.tzname}")
+
+# ----
+
+
+
 
 
 
