@@ -235,11 +235,24 @@ import time
 
 # ----
 
-date_string = '2025-08-15'
-result = time.strptime(date_string, '%Y-%m-%d')
-print(result.tm_year)
-print(result.tm_mon)
-print(result.tm_mday)
+# date_string = '2025-08-15'
+# result = time.strptime(date_string, '%Y-%m-%d')
+# print(result.tm_year)
+# print(result.tm_mon)
+# print(result.tm_mday)
+
+# ----
+
+start = time.time()
+current = time.localtime()
+
+result = time.strftime("%Y-%m-%d", current)
+print("Date: ", result)
+time.sleep(2)
+
+end = time.time()
+print("Execution Time: ", end - start)
+
 
 
 
