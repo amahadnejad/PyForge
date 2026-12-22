@@ -44,6 +44,12 @@ import random
 
 # ----
 
+# students = ['amir', 'ali', 'sara', 'raha', 'reza', 'zahra']
+# result = random.sample(students, 3)
+# print(result)
+
+# ----
+
 
 
 
