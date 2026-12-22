@@ -32,6 +32,12 @@ import random
 
 # ----
 
+# fruits = ['apple', 'banana', 'orange', 'mango']
+# result = random.choice(fruits)
+# print(result)
+
+# ---
+
 
 
 
