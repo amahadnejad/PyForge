@@ -20,8 +20,9 @@ import statistics
 
 # ----
 
-
-
+numbers = [10, 12, 14, 16, 18]
+result = statistics.stdev(numbers)
+print(result)
 
 
 
