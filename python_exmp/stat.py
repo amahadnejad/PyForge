@@ -9,8 +9,19 @@ import statistics
 
 # ----
 
-numbers = [12, 8, 20, 15, 10, 18, 14]
-print("Median: ", statistics.median(numbers))
+# numbers = [12, 8, 20, 15, 10, 18, 14]
+# print("Median: ", statistics.median(numbers))
+
+# ----
+
+# numbers = [5, 8, 5, 10, 8, 5, 12, 8, 5]
+# result = statistics.mode(numbers)
+# print(result)
+
+# ----
+
+
+
 
 
 
