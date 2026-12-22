@@ -20,9 +20,19 @@ import statistics
 
 # ----
 
-numbers = [10, 12, 14, 16, 18]
-result = statistics.stdev(numbers)
-print(result)
+# numbers = [10, 12, 14, 16, 18]
+# result = statistics.stdev(numbers)
+# print(result)
+
+# ----
+
+# numbers = [5, 10, 15, 20, 25]
+# result = statistics.variance(numbers)
+# print(result)
+
+# ----
+
+
 
 
 
