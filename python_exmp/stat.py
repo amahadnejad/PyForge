@@ -32,9 +32,13 @@ import statistics
 
 # ----
 
+# scores = [12, 18, 15, 20, 9, 17, 14]
+# lowest = min(scores)
+# highest = max(scores)
+# avg = statistics.mean(scores)
+# print(f"Lowest: {lowest} | Highest: {highest} | Average: {avg}")
 
-
-
+# ----
 
 
 
