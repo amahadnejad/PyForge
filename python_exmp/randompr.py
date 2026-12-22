@@ -16,9 +16,21 @@ import random
 
 # ----
 
-names = ['amir', 'reza', 'ali', 'sara', 'hadi', 'saman', 'majid', 'zahra']
-result = random.sample(names, 3)
-print(result)
+# names = ['amir', 'reza', 'ali', 'sara', 'hadi', 'saman', 'majid', 'zahra']
+# result = random.sample(names, 3)
+# print(result)
+
+# ----
+
+# dice = random.randint(1, 6)
+# print(f"Dice Result: {dice}")
+
+# ----
+
+
+
+
+
 
 
 
