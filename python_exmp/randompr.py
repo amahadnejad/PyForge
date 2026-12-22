@@ -38,6 +38,12 @@ import random
 
 # ---
 
+# students = ['amir', 'ali', 'sara', 'raha', 'reza']
+# random.shuffle(students)
+# print(students)
+
+# ----
+
 
 
 
