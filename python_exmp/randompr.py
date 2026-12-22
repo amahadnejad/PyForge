@@ -73,11 +73,14 @@ import random
 
 # ----
 
-cards = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-random.shuffle(cards)
-print(cards)
+# cards = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+# random.shuffle(cards)
+# print(cards)
 
+# ----
 
+number = random.uniform(5, 20)
+print(number)
 
 
 
