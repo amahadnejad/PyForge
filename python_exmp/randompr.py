@@ -61,9 +61,21 @@ import random
 
 # ----
 
-food = ['pizza', 'burger', 'cake', 'steak', 'kebab']
-result = random.choice(food)
-print(f"Today's Food: {result}")
+# food = ['pizza', 'burger', 'cake', 'steak', 'kebab']
+# result = random.choice(food)
+# print(f"Today's Food: {result}")
+
+# ----
+
+# students = ['amir', 'reza', 'raha', 'sara', 'saman', 'omid', 'taha', 'ali']
+# result = random.sample(students, 3)
+# print(result)
+
+# ----
+
+
+
+
 
 
 
