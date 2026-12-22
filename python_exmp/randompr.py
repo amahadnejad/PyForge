@@ -79,8 +79,14 @@ import random
 
 # ----
 
-number = random.uniform(5, 20)
-print(number)
+# number = random.uniform(5, 20)
+# print(number)
+
+# ----
+
+dice = random.randint(1, 6)
+print(f"Dice Rolled: {dice}")
+
 
 
 
