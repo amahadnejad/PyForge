@@ -40,5 +40,8 @@ import statistics
 
 # ----
 
+scores = [12, 15, 18, 18, 20, 10, 14, 16]
+print(f"Mean: {statistics.mean(scores)}")
+print(f"Median: {statistics.median(scores)}")
 
 
