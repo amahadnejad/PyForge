@@ -50,6 +50,11 @@ import random
 
 # ----
 
+price = random.uniform(5, 20)
+print(f"Random Price: {price}")
+
+
+
 
 
 
