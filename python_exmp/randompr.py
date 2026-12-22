@@ -55,9 +55,17 @@ import random
 
 # ----
 
-random.seed(42)
-result = random.randint(1, 100)
-print("Random Number: ", result)
+# random.seed(42)
+# result = random.randint(1, 100)
+# print("Random Number: ", result)
+
+# ----
+
+food = ['pizza', 'burger', 'cake', 'steak', 'kebab']
+result = random.choice(food)
+print(f"Today's Food: {result}")
+
+
 
 
 
