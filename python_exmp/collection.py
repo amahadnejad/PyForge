@@ -42,15 +42,24 @@ from collections import Counter
 
 # ----
 
-animals = Counter({
-    "cat": 3,
-    "dog": 2,
-    "bird": 1
-})
-result = list(animals.elements())
+# animals = Counter({
+#     "cat": 3,
+#     "dog": 2,
+#     "bird": 1
+# })
+# result = list(animals.elements())
+# print(result)
+
+# ----
+
+# items = Counter(["apple", "banana", "apple", "orange"])
+# print(items.total())
+
+# ----
+
+scores = Counter([18, 20, 15, 18, 20, 17, 18, 20])
+result = scores.total()
 print(result)
-
-
 
 
 
