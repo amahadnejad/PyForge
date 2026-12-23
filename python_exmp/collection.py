@@ -16,6 +16,18 @@ from collections import Counter
 
 # ----
 
+# numbers = [1, 2, 2, 3, 3, 3, 4]
+# result = Counter(numbers)
+# print(result.most_common(2))
+
+# ----
+
+scores = [18, 15, 20, 18, 17, 20, 18, 15, 20, 20]
+result = Counter(scores)
+print(result.most_common(2))
+
+
+
 
 
 
