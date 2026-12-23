@@ -80,9 +80,18 @@ from collections import Counter
 
 # ----
 
+morning = Counter({
+    "coffee": 2,
+    "tea": 3,
+    "water": 1
+})
 
+evening = Counter({
+    "coffee": 1,
+    "tea": 2,
+    "juice": 4
+})
 
-
-
-
+result = morning + evening
+print(result)
 
