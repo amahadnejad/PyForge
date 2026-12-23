@@ -40,8 +40,21 @@ import statistics
 
 # ----
 
-scores = [12, 15, 18, 18, 20, 10, 14, 16]
-print(f"Mean: {statistics.mean(scores)}")
-print(f"Median: {statistics.median(scores)}")
+# scores = [12, 15, 18, 18, 20, 10, 14, 16]
+# print(f"Mean: {statistics.mean(scores)}")
+# print(f"Median: {statistics.median(scores)}")
+
+# ----
+
+# numbers = [12, 15, 18, 20, 22, 25, 28]
+# print(f"Variance: {statistics.variance(numbers)}")
+# print(f"Standard Deviation: {statistics.stdev(numbers)}")
+
+# ----
+
+
+
+
+
 
 
