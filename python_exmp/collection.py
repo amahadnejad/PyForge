@@ -28,9 +28,20 @@ from collections import Counter
 
 # ----
 
-stock = Counter(["pen", "pen", "book", "pen", "book"])
-sold = Counter(["pen", "book"])
-stock.subtract(sold)
-print(stock)
+# stock = Counter(["pen", "pen", "book", "pen", "book"])
+# sold = Counter(["pen", "book"])
+# stock.subtract(sold)
+# print(stock)
+
+# ----
+
+# scores = Counter([18, 20, 18, 15])
+# new_scores = [20, 20, 17, 18]
+# scores.update(new_scores)
+# print(scores)
+
+# ----
+
+
 
 
