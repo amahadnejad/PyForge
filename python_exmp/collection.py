@@ -57,9 +57,16 @@ from collections import Counter
 
 # ----
 
-scores = Counter([18, 20, 15, 18, 20, 17, 18, 20])
-result = scores.total()
-print(result)
+# scores = Counter([18, 20, 15, 18, 20, 17, 18, 20])
+# result = scores.total()
+# print(result)
+
+# ----
+
+inventory = Counter(["pen", "book", "pen", "pencil"])
+backup = inventory.copy()
+print(backup)
+
 
 
 
