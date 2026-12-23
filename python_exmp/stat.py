@@ -94,5 +94,12 @@ import statistics
 
 # ----
 
+# study_hours = [1, 2, 3, 4, 5]
+# scores = [50, 55, 65, 70, 80]
+# slope, intercept = statistics.linear_regression(study_hours, scores)
+# predicted_score = slope * 6 + intercept
+# print(predicted_score)
+
+
 
 
