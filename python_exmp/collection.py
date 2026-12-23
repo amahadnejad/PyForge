@@ -130,22 +130,31 @@ from collections import Counter
 
 # ----
 
-first = Counter({
-    "apple": 5,
-    "banana": 3,
-    "orange": 4
-})
-second = Counter({
-    "apple": 2,
-    "banana": 6,
-    "grape": 3
-})
+# first = Counter({
+#     "apple": 5,
+#     "banana": 3,
+#     "orange": 4
+# })
+# second = Counter({
+#     "apple": 2,
+#     "banana": 6,
+#     "grape": 3
+# })
 
-result = first | second
-print(result)
+# result = first | second
+# print(result)
 
+# ----
 
+# votes = Counter({
+#     "Ali": 12,
+#     "Reza": 8,
+#     "Taha": 15,
+#     "Amir": 5,
+#     "Omid": 10
+# })
 
+# top_three = votes.most_common(3)
+# print(top_three)
 
-
-
+# ----
