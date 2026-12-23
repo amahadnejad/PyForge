@@ -73,6 +73,13 @@ import statistics
 
 # ----
 
+study_hours = [1, 2, 3, 4, 5, 6]
+scores = [50, 55, 65, 70, 80, 90]
+result = statistics.correlation(study_hours, scores)
+print(result)
+
+
+
 
 
 
