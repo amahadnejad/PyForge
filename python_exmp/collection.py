@@ -63,9 +63,25 @@ from collections import Counter
 
 # ----
 
-inventory = Counter(["pen", "book", "pen", "pencil"])
-backup = inventory.copy()
-print(backup)
+# inventory = Counter(["pen", "book", "pen", "pencil"])
+# backup = inventory.copy()
+# print(backup)
+
+# ----
+
+# sales = {
+#     "laptop": 3,
+#     "phone": 5,
+#     "tablet": 2
+# }
+
+# sales_counter = Counter(sales)
+# print(sales_counter)
+
+# ----
+
+
+
 
 
 
