@@ -114,6 +114,22 @@ from collections import Counter
 
 # ----
 
+# first = Counter({
+#     "apple": 5,
+#     "banana": 3,
+#     "orange": 4
+# })
+# second = Counter({
+#     "apple": 2,
+#     "banana": 6,
+#     "grape": 3
+# })
+
+# common = first & second
+# print(common)
+
+# ----
+
 first = Counter({
     "apple": 5,
     "banana": 3,
@@ -125,8 +141,11 @@ second = Counter({
     "grape": 3
 })
 
-common = first & second
-print(common)
+result = first | second
+print(result)
+
+
+
 
 
 
