@@ -52,10 +52,17 @@ import statistics
 
 # ----
 
-numbers = [10, 20, 30, 40, 50, 60, 70, 80]
-result = statistics.quantiles(numbers, n=4)
-print(result)
+# numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+# result = statistics.quantiles(numbers, n=4)
+# print(result)
 
+# ----
+
+x = [1, 2, 3, 4, 5]
+y = [2, 4, 6, 8, 10]
+
+result = statistics.correlation(x, y)
+print(result)
 
 
 
