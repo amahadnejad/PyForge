@@ -159,16 +159,25 @@ from collections import Counter
 
 # ----
 
+# fruits = Counter({
+#     "apple": 3,
+#     "banana": 2,
+#     "orange": 1
+# })
+
+# result = fruits.elements()
+# print(list(result))
+
+# ----
+
 fruits = Counter({
     "apple": 3,
-    "banana": 2,
-    "orange": 1
+    "banana": 2
 })
 
-result = fruits.elements()
-print(list(result))
-
-
+new_fruits = ["apple", "orange", "banana", "orange", "orange"]
+fruits.update(new_fruits)
+print(fruits)
 
 
 
