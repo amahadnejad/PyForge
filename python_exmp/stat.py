@@ -80,12 +80,19 @@ import statistics
 
 # ----
 
-x = [1, 2, 3, 4, 5]
-y = [5, 2, 8, 1, 4]
-result = statistics.correlation(x, y)
-print(result)
+# x = [1, 2, 3, 4, 5]
+# y = [5, 2, 8, 1, 4]
+# result = statistics.correlation(x, y)
+# print(result)
 
+# ----
 
+# x = [1, 2, 3, 4, 5]
+# y = [3, 5, 7, 9, 11]
+# result = statistics.linear_regression(x, y)
+# print(result)
+
+# ----
 
 
 
