@@ -158,3 +158,19 @@ from collections import Counter
 # print(top_three)
 
 # ----
+
+fruits = Counter({
+    "apple": 3,
+    "banana": 2,
+    "orange": 1
+})
+
+result = fruits.elements()
+print(list(result))
+
+
+
+
+
+
+
