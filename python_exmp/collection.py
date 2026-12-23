@@ -97,19 +97,36 @@ from collections import Counter
 
 # ----
 
-stock = Counter({
-    "apple": 10,
-    "banana": 8,
-    "orange": 5
+# stock = Counter({
+#     "apple": 10,
+#     "banana": 8,
+#     "orange": 5
+# })
+
+# sold = Counter({
+#     "apple": 3,
+#     "banana": 2,
+#     "orange": 1
+# })
+
+# result = stock - sold
+# print(result)
+
+# ----
+
+first = Counter({
+    "apple": 5,
+    "banana": 3,
+    "orange": 4
+})
+second = Counter({
+    "apple": 2,
+    "banana": 6,
+    "grape": 3
 })
 
-sold = Counter({
-    "apple": 3,
-    "banana": 2,
-    "orange": 1
-})
+common = first & second
+print(common)
 
-result = stock - sold
-print(result)
 
 
