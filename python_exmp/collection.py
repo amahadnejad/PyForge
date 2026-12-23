@@ -22,12 +22,15 @@ from collections import Counter
 
 # ----
 
-scores = [18, 15, 20, 18, 17, 20, 18, 15, 20, 20]
-result = Counter(scores)
-print(result.most_common(2))
+# scores = [18, 15, 20, 18, 17, 20, 18, 15, 20, 20]
+# result = Counter(scores)
+# print(result.most_common(2))
 
+# ----
 
-
-
+stock = Counter(["pen", "pen", "book", "pen", "book"])
+sold = Counter(["pen", "book"])
+stock.subtract(sold)
+print(stock)
 
 
