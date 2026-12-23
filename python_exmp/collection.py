@@ -80,18 +80,36 @@ from collections import Counter
 
 # ----
 
-morning = Counter({
-    "coffee": 2,
-    "tea": 3,
-    "water": 1
+# morning = Counter({
+#     "coffee": 2,
+#     "tea": 3,
+#     "water": 1
+# })
+
+# evening = Counter({
+#     "coffee": 1,
+#     "tea": 2,
+#     "juice": 4
+# })
+
+# result = morning + evening
+# print(result)
+
+# ----
+
+stock = Counter({
+    "apple": 10,
+    "banana": 8,
+    "orange": 5
 })
 
-evening = Counter({
-    "coffee": 1,
-    "tea": 2,
-    "juice": 4
+sold = Counter({
+    "apple": 3,
+    "banana": 2,
+    "orange": 1
 })
 
-result = morning + evening
+result = stock - sold
 print(result)
+
 
