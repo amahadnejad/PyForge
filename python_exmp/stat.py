@@ -58,11 +58,21 @@ import statistics
 
 # ----
 
-x = [1, 2, 3, 4, 5]
-y = [2, 4, 6, 8, 10]
+# x = [1, 2, 3, 4, 5]
+# y = [2, 4, 6, 8, 10]
 
-result = statistics.correlation(x, y)
-print(result)
+# result = statistics.correlation(x, y)
+# print(result)
+
+# ----
+
+# x = [1, 2, 3, 4, 5]
+# y = [10, 8, 6, 4, 2]
+# result = statistics.correlation(x, y)
+# print(result)
+
+# ----
+
 
 
 
