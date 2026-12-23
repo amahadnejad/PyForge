@@ -42,6 +42,15 @@ from collections import Counter
 
 # ----
 
+animals = Counter({
+    "cat": 3,
+    "dog": 2,
+    "bird": 1
+})
+result = list(animals.elements())
+print(result)
+
+
 
 
 
