@@ -47,12 +47,32 @@ import json
 
 # ----
 
-book = {
-    "title": "Python Basic",
-    "author": "John",
-    "pages": 250
-}
+# book = {
+#     "title": "Python Basic",
+#     "author": "John",
+#     "pages": 250
+# }
 
-result = json.dumps(book, indent=4)
-print(result)
+# result = json.dumps(book, indent=4)
+# print(result)
+
+# ----
+
+# person = {
+#     "name": "John",
+#     "age": 25,
+#     "city": "Tehran"
+# }
+
+# result = json.dumps(person, sort_keys=True)
+# print(result)
+
+# ----
+
+
+
+
+
+
+
 
