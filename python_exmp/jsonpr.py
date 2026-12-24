@@ -16,15 +16,31 @@ import json
 
 # ----
 
-product = {
-    "name": "Laptop",
-    "price": 1200,
-    "brand": "Lenovo"
-}
+# product = {
+#     "name": "Laptop",
+#     "price": 1200,
+#     "brand": "Lenovo"
+# }
 
-result = json.dumps(product)
-print(result)
-print(type(result))
+# result = json.dumps(product)
+# print(result)
+# print(type(result))
+
+# ----
+
+
+# json_data = '{"name": "Amir", "age": 22, "language": "Python"}'
+# result = json.loads(json_data)
+# print(result)
+# print(type(result))
+
+# ----
+
+
+
+
+
+
 
 
 
