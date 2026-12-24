@@ -69,10 +69,17 @@ import json
 
 # ----
 
+employee = {
+    "name": "Amir",
+    "department": "IR-AI",
+    "skills": {
+        "python": 90,
+        "Django": 80
+    }
+}
 
-
-
-
+result = json.dumps(employee, indent=4)
+print(result)
 
 
 
