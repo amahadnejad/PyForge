@@ -83,26 +83,51 @@ import json
 
 # ----
 
-students = {
-    "student1": {
-        "name": "Ali",
-        "age": 20,
-        "score": 50 },
+# students = {
+#     "student1": {
+#         "name": "Ali",
+#         "age": 20,
+#         "score": 50 },
+#
+#     "student2": {
+#         "name": "Amir",
+#         "age": 25,
+#         "score": 70},
+#
+#     "student3": {
+#             "name": "Reza",
+#             "age": 36,
+#             "score": 92},
+# }
+#
+# result = json.dumps(students, indent=4)
+# data = json.loads(result)
+# print(data)
+# print(type(data))
+# print(data['student2']['name'])
 
-    "student2": {
-        "name": "Amir",
-        "age": 25,
-        "score": 70},
+# ----
 
-    "student3": {
-            "name": "Reza",
-            "age": 36,
-            "score": 92},
-}
+products = [
+    {
+        "name": "Mouse",
+        "price": 20,
+        "brand": "HP"
+    },
+    {
+        "name": "Keyboard",
+        "price": 35,
+        "brand": "Razor"
+    },
+    {
+        "name": "RAM",
+        "price": 120,
+        "brand": "Acer"
+    }
+]
 
-result = json.dumps(students, indent=4)
+result = json.dumps(products)
+print(result)
 data = json.loads(result)
-print(data)
-print(type(data))
-print(data['student2']['name'])
-
+product = data[1]['price']
+print(product)
