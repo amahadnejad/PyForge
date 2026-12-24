@@ -69,17 +69,40 @@ import json
 
 # ----
 
-employee = {
-    "name": "Amir",
-    "department": "IR-AI",
-    "skills": {
-        "python": 90,
-        "Django": 80
-    }
+# employee = {
+#     "name": "Amir",
+#     "department": "IR-AI",
+#     "skills": {
+#         "python": 90,
+#         "Django": 80
+#     }
+# }
+
+# result = json.dumps(employee, indent=4)
+# print(result)
+
+# ----
+
+students = {
+    "student1": {
+        "name": "Ali",
+        "age": 20,
+        "score": 50 },
+
+    "student2": {
+        "name": "Amir",
+        "age": 25,
+        "score": 70},
+
+    "student3": {
+            "name": "Reza",
+            "age": 36,
+            "score": 92},
 }
 
-result = json.dumps(employee, indent=4)
-print(result)
-
-
+result = json.dumps(students, indent=4)
+data = json.loads(result)
+print(data)
+print(type(data))
+print(data['student2']['name'])
 
