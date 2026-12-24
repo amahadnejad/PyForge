@@ -36,11 +36,23 @@ import json
 
 # ----
 
+# student = {
+#     "name": "Amir",
+#     "age": 22,
+#     "language": "Python"
+# }
 
+# result = json.dumps(student, indent=4)
+# print(result)
 
+# ----
 
+book = {
+    "title": "Python Basic",
+    "author": "John",
+    "pages": 250
+}
 
-
-
-
+result = json.dumps(book, indent=4)
+print(result)
 
