@@ -38,6 +38,21 @@ from unittest import result
 
 # ----
 
+# def logger(func):
+#     def wrapper(*args, **kwargs):
+#         print("function Is Running!")
+#         result = func(*args, **kwargs)
+#         return result
+#     return wrapper
+
+
+# @logger
+# def multiply(a, b):
+#     return a * b
+
+# print(multiply(5, 6))
+
+# ----
 
 
 
