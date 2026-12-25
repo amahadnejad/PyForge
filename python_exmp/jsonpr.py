@@ -144,10 +144,15 @@ import json
 
 # ----
 
-# student = '{"name" : "Amir", "age": 25, "city": "Tehran"}'
-# student_dict  = json.loads(student)
-# print(student_dict)
-# print(type(student_dict))
+student = '{"name" : "Amir", "age": 25, "city": "Tehran"}'
+student_dict  = json.loads(student)
+
+print(student_dict)
+print(type(student_dict))
+
+print(f"Name: {student_dict['name']}")
+print(f"Age: {student_dict['age']}")
+print(f"City: {student_dict['city']}")
 
 # ----
 
