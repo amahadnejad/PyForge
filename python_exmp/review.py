@@ -117,22 +117,45 @@ from unittest import result
 
 # ----
 
-def repeat(times):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            result = None
-            for _ in range(times):
-                result = func(*args, **kwargs)
-            return result
-        return wrapper
-    return decorator
+# def repeat(times):
+#     def decorator(func):
+#         def wrapper(*args, **kwargs):
+#             result = None
+#             for _ in range(times):
+#                 result = func(*args, **kwargs)
+#             return result
+#         return wrapper
+#     return decorator
 
 
-@repeat(3)
-def say_hello(name):
-    print(f"Hello {name}!")
+# @repeat(3)
+# def say_hello(name):
+#     print(f"Hello {name}!")
 
-say_hello("John")
+# say_hello("John")
+
+# ----
+
+# from functools import wraps
+
+# def my_decorator(func):
+#     @wraps(func)
+#     def wrapper(*args, **kwargs):
+#         return func(*args, **kwargs)
+#     return wrapper
+
+
+# @my_decorator
+# def greet():
+#     """
+#         This Function Returns a greeting
+#     """
+#     return "Hello World"
+
+# print(greet.__name__)
+# print(greet.__doc__)
+
+# ----
 
 
 
