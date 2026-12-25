@@ -144,19 +144,27 @@ import json
 
 # ----
 
-student = '{"name" : "Amir", "age": 25, "city": "Tehran"}'
-student_dict  = json.loads(student)
+# student = '{"name" : "Amir", "age": 25, "city": "Tehran"}'
+# student_dict  = json.loads(student)
 
-print(student_dict)
-print(type(student_dict))
+# print(student_dict)
+# print(type(student_dict))
 
-print(f"Name: {student_dict['name']}")
-print(f"Age: {student_dict['age']}")
-print(f"City: {student_dict['city']}")
+# print(f"Name: {student_dict['name']}")
+# print(f"Age: {student_dict['age']}")
+# print(f"City: {student_dict['city']}")
 
 # ----
 
+product = {"name": "HP", "price": 1400, "category": "Monitor"}
+with open("product.json", "w") as file:
+    json.dump(product, file, indent=4)
 
+print("File Has Been Created")
+
+with open("product.json", "r") as file:
+    result = json.load(file)
+    print(result)
 
 
 
