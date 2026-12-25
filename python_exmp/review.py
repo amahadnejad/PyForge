@@ -159,13 +159,16 @@ from unittest import result
 
 # Enumerate
 
-numbers = [10, 20, 30, 40, 50]
-for index, value in enumerate(reversed(numbers), start=1):
-    print(index, value)
+# numbers = [10, 20, 30, 40, 50]
+# for index, value in enumerate(reversed(numbers), start=1):
+#     print(index, value)
 
+# ----
 
-
-
+numbers = [12, 7, 25, 8, 30, 15]
+for index, value in enumerate(numbers, start=1):
+    if value > 10:
+        print(index, value)
 
 
 
