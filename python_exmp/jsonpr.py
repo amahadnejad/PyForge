@@ -134,13 +134,25 @@ import json
 
 # ----
 
-user = {
-    "name": "Laptop",
-    "price": 1200,
-}
-data = json.dumps(user)
-print(data)
-print(type(data))
+# user = {
+#     "name": "Laptop",
+#     "price": 1200,
+# }
+# data = json.dumps(user)
+# print(data)
+# print(type(data))
+
+# ----
+
+# student = '{"name" : "Amir", "age": 25, "city": "Tehran"}'
+# student_dict  = json.loads(student)
+# print(student_dict)
+# print(type(student_dict))
+
+# ----
+
+
+
 
 
 
