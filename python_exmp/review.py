@@ -157,5 +157,16 @@ from unittest import result
 
 # ----
 
+# Enumerate
+
+numbers = [10, 20, 30, 40, 50]
+for index, value in enumerate(reversed(numbers), start=1):
+    print(index, value)
+
+
+
+
+
+
 
 
