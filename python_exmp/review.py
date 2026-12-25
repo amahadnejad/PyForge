@@ -165,10 +165,18 @@ from unittest import result
 
 # ----
 
-numbers = [12, 7, 25, 8, 30, 15]
-for index, value in enumerate(numbers, start=1):
-    if value > 10:
-        print(index, value)
+# numbers = [12, 7, 25, 8, 30, 15]
+# for index, value in enumerate(numbers, start=1):
+#     if value > 10:
+#         print(index, value)
+
+# ----
+
+names = ["Ali", "Sara", "Reza", "Mina", "Amir"]
+for index, item in enumerate(names, start=1):
+    if len(item) > 3:
+        print(index, item)
+
 
 
 
