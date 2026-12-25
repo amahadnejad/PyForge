@@ -172,10 +172,23 @@ from unittest import result
 
 # ----
 
-names = ["Ali", "Sara", "Reza", "Mina", "Amir"]
-for index, item in enumerate(names, start=1):
-    if len(item) > 3:
-        print(index, item)
+# names = ["Ali", "Sara", "Reza", "Mina", "Amir"]
+# for index, item in enumerate(names, start=1):
+#     if len(item) > 3:
+#         print(index, item)
+
+# ----
+
+students = {
+    "Ali": 18,
+    "Sara": 20,
+    "Reza": 16,
+    "Mina": 19
+}
+
+for index, (name, score) in enumerate(students.items(), start=1):
+    print(index, name, score)
+
 
 
 
