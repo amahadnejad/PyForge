@@ -179,18 +179,23 @@ from unittest import result
 
 # ----
 
-students = {
-    "Ali": 18,
-    "Sara": 20,
-    "Reza": 16,
-    "Mina": 19
-}
+# students = {
+#     "Ali": 18,
+#     "Sara": 20,
+#     "Reza": 16,
+#     "Mina": 19
+# }
 
-for index, (name, score) in enumerate(students.items(), start=1):
-    print(index, name, score)
+# for index, (name, score) in enumerate(students.items(), start=1):
+#     print(index, name, score)
 
+# ----
 
+# numbers = [10, 20, 30, 40, 50]
+# result = [(index, item * index) for index, item in enumerate(numbers, start=1)]
+# print(result)
 
+# ----
 
 
 
