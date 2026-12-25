@@ -97,4 +97,30 @@ from unittest import result
 
 # ----
 
+def admin_only(func):
+    def wrapper(role, *args, **kwargs):
+        if role == "admin":
+            result = func(*args, **kwargs)
+            return result
+        else:
+            return "Access Denied!"
+    return wrapper
+
+
+@admin_only
+def delete_user(username):
+    return f"User {username} has been deleted!"
+
+
+print(delete_user("admin", "Amir"))
+print(delete_user("guest", "Amir"))
+
+
+
+
+
+
+
+
+
 
