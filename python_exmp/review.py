@@ -97,30 +97,42 @@ from unittest import result
 
 # ----
 
-def admin_only(func):
-    def wrapper(role, *args, **kwargs):
-        if role == "admin":
-            result = func(*args, **kwargs)
+# def admin_only(func):
+#     def wrapper(role, *args, **kwargs):
+#         if role == "admin":
+#             result = func(*args, **kwargs)
+#             return result
+#         else:
+#             return "Access Denied!"
+#     return wrapper
+
+
+# @admin_only
+# def delete_user(username):
+#     return f"User {username} has been deleted!"
+
+
+# print(delete_user("admin", "Amir"))
+# print(delete_user("guest", "Amir"))
+
+# ----
+
+def repeat(times):
+    def decorator(func):
+        def wrapper(*args, **kwargs):
+            result = None
+            for _ in range(times):
+                result = func(*args, **kwargs)
             return result
-        else:
-            return "Access Denied!"
-    return wrapper
+        return wrapper
+    return decorator
 
 
-@admin_only
-def delete_user(username):
-    return f"User {username} has been deleted!"
+@repeat(3)
+def say_hello(name):
+    print(f"Hello {name}!")
 
-
-print(delete_user("admin", "Amir"))
-print(delete_user("guest", "Amir"))
-
-
-
-
-
-
-
+say_hello("John")
 
 
 
