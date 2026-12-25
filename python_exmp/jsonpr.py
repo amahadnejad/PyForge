@@ -108,26 +108,40 @@ import json
 
 # ----
 
-products = [
-    {
-        "name": "Mouse",
-        "price": 20,
-        "brand": "HP"
-    },
-    {
-        "name": "Keyboard",
-        "price": 35,
-        "brand": "Razor"
-    },
-    {
-        "name": "RAM",
-        "price": 120,
-        "brand": "Acer"
-    }
-]
+# products = [
+#     {
+#         "name": "Mouse",
+#         "price": 20,
+#         "brand": "HP"
+#     },
+#     {
+#         "name": "Keyboard",
+#         "price": 35,
+#         "brand": "Razor"
+#     },
+#     {
+#         "name": "RAM",
+#         "price": 120,
+#         "brand": "Acer"
+#     }
+# ]
 
-result = json.dumps(products)
-print(result)
-data = json.loads(result)
-product = data[1]['price']
-print(product)
+# result = json.dumps(products)
+# print(result)
+# data = json.loads(result)
+# product = data[1]['price']
+# print(product)
+
+# ----
+
+user = {
+    "name": "Laptop",
+    "price": 1200,
+}
+data = json.dumps(user)
+print(data)
+print(type(data))
+
+
+
+
