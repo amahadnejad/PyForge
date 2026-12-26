@@ -324,3 +324,24 @@
 
 # ----
 
+# students = {
+#     "Ali": 18,
+#     "Sara": 15,
+#     "Reza": 20,
+#     "Mina": 17,
+#     "Amir": 12
+# }
+
+# passed_students = {name: score for name, score in students.items() if score >= 17}
+# print(passed_students)
+
+# ----
+
+
+
+
+
+
+
+
+
