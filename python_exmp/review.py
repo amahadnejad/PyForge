@@ -1,9 +1,6 @@
 """
     Quick Review
 """
-from calendar import weekday
-from unittest import result
-
 
 # Decorators
 
@@ -240,14 +237,31 @@ from unittest import result
 
 # ----
 
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
 
-result = [num for row in matrix for num in row if num > 4]
+# result = [num for row in matrix for num in row if num > 4]
+# print(result)
+
+# ----
+
+# numbers= [2, 4, 6, 8, 10]
+# squares = {i: i ** 2 for i in numbers}
+# print(squares)
+# print(type(squares))
+
+# ----
+
+# numbers = [3, 5, 8, 10, 12, 15, 20]
+# even_squares = {num: num ** 3 for num in numbers if num % 2 == 0}
+# print(even_squares)
+
+# ----
+
+numbers = [10, 15, 20, 25, 30, 35]
+result = {num: "Even" if num % 2 == 0 else "Odd" for num in numbers}
 print(result)
-
-
 
