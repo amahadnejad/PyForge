@@ -307,7 +307,20 @@
 
 # ----
 
-words = ['python', 'django', 'machine', 'Learning']
-result = [word.upper() for word in words if len(word) > 6]
-print(result)
+# words = ['python', 'django', 'machine', 'Learning']
+# result = [word.upper() for word in words if len(word) > 6]
+# print(result)
+
+# ----
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+
+# result = [num ** 2 for row in matrix for num in row if num % 2 == 0]
+# print(result)
+
+# ----
 
