@@ -279,13 +279,33 @@
 
 # ----
 
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
-flattened = [item for row in matrix for item in row]
-print(flattened)
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+# flattened = [item for row in matrix for item in row]
+# print(flattened)
+
+# ----
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+
+# result = [item for row in matrix for item in row if item % 2 == 0]
+# print(result)
+
+# ----
+
+# students = ["Ali", "Reza", "Sara"]
+# scores = [18, 15, 20]
+# result = {name: score for name, score in zip(students, scores)}
+# print(result)
+
+# ----
 
 
 
