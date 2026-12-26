@@ -273,10 +273,19 @@
 
 # ----
 
-numbers = [1, 2, 2, 3, 4, 4, 5, 6, 6, 7]
-squares = {i ** 2 for i in numbers if i > 3}
-print(squares)
+# numbers = [1, 2, 2, 3, 4, 4, 5, 6, 6, 7]
+# squares = {i ** 2 for i in numbers if i > 3}
+# print(squares)
 
+# ----
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+flattened = [item for row in matrix for item in row]
+print(flattened)
 
 
 
