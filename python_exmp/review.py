@@ -217,9 +217,19 @@ from unittest import result
 
 # ----
 
-numbers = [5, 10, 15, 20, 25, 30, 35, 40]
-result = [i for i in numbers if i % 10 == 0 and i > 10]
-print(result)
+# numbers = [5, 10, 15, 20, 25, 30, 35, 40]
+# result = [i for i in numbers if i % 10 == 0 and i > 10]
+# print(result)
+
+# ----
+
+# numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+# result = [num * 2 if num % 2 == 0 else num * 3 for num in numbers]
+# print(result)
+
+# ----
+
+
 
 
 
