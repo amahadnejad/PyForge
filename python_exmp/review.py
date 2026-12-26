@@ -197,5 +197,8 @@ from unittest import result
 
 # ----
 
+# Comprehension
 
-
+numbers = [3, 7, 10, 14, 18, 21, 25, 30]
+even_numbers = [i for i in numbers if i % 2 == 0]
+print(even_numbers)
