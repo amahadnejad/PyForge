@@ -229,13 +229,25 @@ from unittest import result
 
 # ----
 
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+
+# flattened = [number for row in matrix for number in row]
+# print(flattened)
+
+# ----
+
 matrix = [
     [1, 2, 3],
     [4, 5, 6],
     [7, 8, 9]
 ]
 
-flattened = [number for row in matrix for number in row]
-print(flattened)
+result = [num for row in matrix for num in row if num > 4]
+print(result)
+
 
 
