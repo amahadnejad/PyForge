@@ -307,6 +307,7 @@
 
 # ----
 
-
-
+words = ['python', 'django', 'machine', 'Learning']
+result = [word.upper() for word in words if len(word) > 6]
+print(result)
 
