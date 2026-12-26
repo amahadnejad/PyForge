@@ -337,11 +337,15 @@
 
 # ----
 
-numbers = {1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8}
-result = {num ** 2 for num in numbers if num % 2 == 0}
-print(result)
+# numbers = {1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8}
+# result = {num ** 2 for num in numbers if num % 2 == 0}
+# print(result)
 
+# ----
 
+scores = {12, 18, 15, 20, 9, 17, 14}
+result = (score * 2 for score in scores if score >= 17)
+print(list(result))
 
 
 
