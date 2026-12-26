@@ -205,11 +205,15 @@ from unittest import result
 
 # ----
 
-numbers = [2, 5, 8, 11, 14, 17, 19]
-squares = [i ** 2 for i in numbers if i > 10]
-print(squares)
+# numbers = [2, 5, 8, 11, 14, 17, 19]
+# squares = [i ** 2 for i in numbers if i > 10]
+# print(squares)
 
+# ----
 
+names = ["amir", "sara", "reza", "mina", "ali"]
+upper_name = [i.upper() for i in names]
+print(upper_name)
 
 
 
