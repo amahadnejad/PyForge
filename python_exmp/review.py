@@ -337,8 +337,9 @@
 
 # ----
 
-
-
+numbers = {1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8}
+result = {num ** 2 for num in numbers if num % 2 == 0}
+print(result)
 
 
 
