@@ -343,10 +343,71 @@
 
 # ----
 
-scores = {12, 18, 15, 20, 9, 17, 14}
-result = (score * 2 for score in scores if score >= 17)
-print(list(result))
+# scores = {12, 18, 15, 20, 9, 17, 14}
+# result = (score * 2 for score in scores if score >= 17)
+# print(list(result))
 
+# ----
 
+# students = [
+#     ['Ali', 18],
+#     ['Sara', 20],
+#     ['Reza', 16],
+#     ['Amir', 19]
+# ]
+
+# result = [f"{index}: {student[0]} - {student[1]}" for index, student in enumerate(students, start=1) if student[1] >= 18]
+# print(result)
+
+# ----
+
+# products = [
+#     ["Laptop", 1200],
+#     ["Mouse", 25],
+#     ["Keyboard", 75],
+#     ["Monitor", 300],
+#     ["USB", 10],
+# ]
+# result = [f"{index}: {product[0]} : ${product[1]}" for index, product in enumerate(products, start=1) if product[1] > 50]
+# print(result)
+
+# ----
+
+# students = [
+#     ["Ali", 18],
+#     ["Sara", 15],
+#     ["Reza", 20],
+#     ["Amir", 12],
+#     ["Mina", 19],
+# ]
+
+# result = {index: student[0] for index, student in enumerate(students, start=1) if student[1] >= 18}
+# print(result)
+
+# ----
+
+# categories = [
+#     ["Laptop", "Mouse", "Keyboard"],
+#     ["Monitor", "USB", "Webcam"],
+#     ["Phone", "Tablet", "Charger"]
+# ]
+
+# result = [f"Category: {category_index} - {product}" for category_index, category in enumerate(categories, start=1)
+#           for product in category if len(product) > 5 ]
+# print(result)
+
+# ----
+
+students = [
+    {"name": "Ali", "scores": [18, 20, 16]},
+    {"name": "Sara", "scores": [12, 15, 14]},
+    {"name": "Reza", "scores": [19, 20, 18]},
+    {"name": "Amir", "scores": [17, 16, 15]},
+    {"name": "Mina", "scores": [20, 19, 18]},
+]
+
+result = {index: student['name'] for index, student in enumerate(students, start=1)
+          if sum(student['scores']) / len(student['scores']) >= 18}
+print(result)
 
 
