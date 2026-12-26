@@ -199,6 +199,18 @@ from unittest import result
 
 # Comprehension
 
-numbers = [3, 7, 10, 14, 18, 21, 25, 30]
-even_numbers = [i for i in numbers if i % 2 == 0]
-print(even_numbers)
+# numbers = [3, 7, 10, 14, 18, 21, 25, 30]
+# even_numbers = [i for i in numbers if i % 2 == 0]
+# print(even_numbers)
+
+# ----
+
+numbers = [2, 5, 8, 11, 14, 17, 19]
+squares = [i ** 2 for i in numbers if i > 10]
+print(squares)
+
+
+
+
+
+
