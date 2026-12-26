@@ -261,7 +261,15 @@
 
 # ----
 
-numbers = [10, 15, 20, 25, 30, 35]
-result = {num: "Even" if num % 2 == 0 else "Odd" for num in numbers}
+# numbers = [10, 15, 20, 25, 30, 35]
+# result = {num: "Even" if num % 2 == 0 else "Odd" for num in numbers}
+# print(result)
+
+# ----
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+result = {i: i ** 2 for i in numbers if i % 2 == 0}
 print(result)
+
+
 
