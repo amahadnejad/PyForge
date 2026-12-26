@@ -211,9 +211,16 @@ from unittest import result
 
 # ----
 
-names = ["amir", "sara", "reza", "mina", "ali"]
-upper_name = [i.upper() for i in names]
-print(upper_name)
+# names = ["amir", "sara", "reza", "mina", "ali"]
+# upper_name = [i.upper() for i in names]
+# print(upper_name)
+
+# ----
+
+numbers = [5, 10, 15, 20, 25, 30, 35, 40]
+result = [i for i in numbers if i % 10 == 0 and i > 10]
+print(result)
+
 
 
 
