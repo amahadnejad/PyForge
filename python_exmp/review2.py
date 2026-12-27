@@ -7,6 +7,8 @@ from types import TracebackType
 
 from types import TracebackType
 
+from types import TracebackType
+
 
 # Decorators
 
@@ -118,10 +120,17 @@ from types import TracebackType
 
 # ----
 
+class ErrorHandler:
+    def __enter__(self):
+        print("Starting...")
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        if exc_type:
+            print("An Error Occurred!")
+        else:
+            print("Finished Successfully!")
 
 
-
-
-
-
+with ErrorHandler() as eh:
+    print("Learning Python...")
 
