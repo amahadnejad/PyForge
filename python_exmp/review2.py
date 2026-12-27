@@ -138,22 +138,40 @@ from types import TracebackType
 
 # ----
 
-class FileManager:
-    def __enter__(self):
-        self.file = open("data.txt", 'w')
-        print("File Is Opened!")
-        return self.file
+# class FileManager:
+#     def __enter__(self):
+#         self.file = open("data.txt", 'w')
+#         print("File Is Opened!")
+#         return self.file
 
-    def __exit__(self, exc_type, exc_val, exc_tb):
-        self.file.close()
-        print("File Closed!")
+#     def __exit__(self, exc_type, exc_val, exc_tb):
+#         self.file.close()
+#         print("File Closed!")
 
-with FileManager() as fm:
-    fm.write("Learning Context Managers!")
+# with FileManager() as fm:
+#     fm.write("Learning Context Managers!")
+
+# ----
+
+# OOP Review
+
+class Dog:
+    def make_sound(self):
+        print("Dog Says Woof!")
 
 
+class Bird:
+    def make_sound(self):
+        print("Bird Is Singing!")
 
 
+def animal_sound(animal):
+    animal.make_sound()
+
+dog = Dog()
+bird = Bird()
+animal_sound(dog)
+animal_sound(bird)
 
 
 
