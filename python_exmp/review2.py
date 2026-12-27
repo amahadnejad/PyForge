@@ -9,6 +9,8 @@ from types import TracebackType
 
 from types import TracebackType
 
+from types import TracebackType
+
 
 # Decorators
 
@@ -120,17 +122,39 @@ from types import TracebackType
 
 # ----
 
-class ErrorHandler:
+# class ErrorHandler:
+#     def __enter__(self):
+#         print("Starting...")
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     if exc_type:
+    #         print("An Error Occurred!")
+    #     else:
+    #         print("Finished Successfully!")
+
+
+# with ErrorHandler() as eh:
+#     print("Learning Python...")
+
+# ----
+
+class FileManager:
     def __enter__(self):
-        print("Starting...")
+        self.file = open("data.txt", 'w')
+        print("File Is Opened!")
+        return self.file
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        if exc_type:
-            print("An Error Occurred!")
-        else:
-            print("Finished Successfully!")
+        self.file.close()
+        print("File Closed!")
+
+with FileManager() as fm:
+    fm.write("Learning Context Managers!")
 
 
-with ErrorHandler() as eh:
-    print("Learning Python...")
+
+
+
+
+
 
