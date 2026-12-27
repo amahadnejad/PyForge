@@ -3,6 +3,9 @@
 """
 from functools import wraps
 
+from types import TracebackType
+
+
 # Decorators
 
 # def show_result(func):
@@ -61,24 +64,44 @@ from functools import wraps
 
 # ----
 
-def uppercase(func):
-    @wraps(func)
-    def wrapper(*args, **kwargs):
-        result = func(*args, **kwargs)
-        return result.upper()
-    return wrapper
+# def uppercase(func):
+#     @wraps(func)
+#     def wrapper(*args, **kwargs):
+#         result = func(*args, **kwargs)
+#         return result.upper()
+#     return wrapper
 
-def show_message(func):
-    def wrapper(*args, **kwargs):
-        print("Executing Function...")
-        result = func(*args, **kwargs)
-        return result
-    return wrapper
+# def show_message(func):
+#     def wrapper(*args, **kwargs):
+#         print("Executing Function...")
+#         result = func(*args, **kwargs)
+#         return result
+#     return wrapper
 
-@uppercase
-@show_message
-def greet(name):
-    return f"Hello {name}"
+# @uppercase
+# @show_message
+# def greet(name):
+#     return f"Hello {name}"
 
-result = greet("Amir")
-print(result)
+# result = greet("Amir")
+# print(result)
+
+# ----
+
+# Context Managers Review
+
+class Working:
+    def __enter__(self):
+        print("Start Working...")
+    def __exit__(self, exc_type,  exc_value, exc_tb):
+        print("Finish Working...")
+
+
+with Working():
+    print("Learning...")
+
+
+
+
+
+
