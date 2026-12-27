@@ -155,23 +155,66 @@ from types import TracebackType
 
 # OOP Review
 
-class Dog:
-    def make_sound(self):
-        print("Dog Says Woof!")
+# class Dog:
+#     def make_sound(self):
+#         print("Dog Says Woof!")
 
 
-class Bird:
-    def make_sound(self):
-        print("Bird Is Singing!")
+# class Bird:
+#     def make_sound(self):
+#         print("Bird Is Singing!")
 
 
-def animal_sound(animal):
-    animal.make_sound()
+# def animal_sound(animal):
+#     animal.make_sound()
 
-dog = Dog()
-bird = Bird()
-animal_sound(dog)
-animal_sound(bird)
+# dog = Dog()
+# bird = Bird()
+# animal_sound(dog)
+# animal_sound(bird)
+
+# ----
+
+# from abc import ABC, abstractmethod
+
+# class Vehicle(ABC):
+#     @abstractmethod
+#     def start(self):
+#         print("Car Is Starting...")
+
+# class Car(Vehicle):
+#     def start(self):
+#         print("Car Is Starting!")
+
+# class Motorcycle(Vehicle):
+#     def start(self):
+#         print("Motorcycle Is Starting!")
+
+# car = Car()
+# car.start()
+
+# mc = Motorcycle()
+# mc.start()
+
+# ----
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
