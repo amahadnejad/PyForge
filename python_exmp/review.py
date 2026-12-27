@@ -398,16 +398,16 @@
 
 # ----
 
-students = [
-    {"name": "Ali", "scores": [18, 20, 16]},
-    {"name": "Sara", "scores": [12, 15, 14]},
-    {"name": "Reza", "scores": [19, 20, 18]},
-    {"name": "Amir", "scores": [17, 16, 15]},
-    {"name": "Mina", "scores": [20, 19, 18]},
-]
+# students = [
+#     {"name": "Ali", "scores": [18, 20, 16]},
+#     {"name": "Sara", "scores": [12, 15, 14]},
+#     {"name": "Reza", "scores": [19, 20, 18]},
+#     {"name": "Amir", "scores": [17, 16, 15]},
+#     {"name": "Mina", "scores": [20, 19, 18]},
+# ]
 
-result = {index: student['name'] for index, student in enumerate(students, start=1)
-          if sum(student['scores']) / len(student['scores']) >= 18}
-print(result)
+# result = {index: student['name'] for index, student in enumerate(students, start=1)
+#           if sum(student['scores']) / len(student['scores']) >= 18}
+# print(result)
 
-
+# ----
