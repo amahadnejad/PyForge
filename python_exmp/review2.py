@@ -5,6 +5,8 @@ from functools import wraps
 
 from types import TracebackType
 
+from types import TracebackType
+
 
 # Decorators
 
@@ -90,15 +92,33 @@ from types import TracebackType
 
 # Context Managers Review
 
-class Working:
-    def __enter__(self):
-        print("Start Working...")
-    def __exit__(self, exc_type,  exc_value, exc_tb):
-        print("Finish Working...")
+# class Working:
+#     def __enter__(self):
+#         print("Start Working...")
+#     def __exit__(self, exc_type,  exc_value, exc_tb):
+#         print("Finish Working...")
 
 
-with Working():
-    print("Learning...")
+# with Working():
+#     print("Learning...")
+
+# ----
+
+# class FileManager:
+#     def __enter__(self):
+#         print("Opening File...")
+#         return "File Is Ready!"
+
+    # def __exit__(self, exc_type, exc_val, exc_tb):
+    #     print("Closing File...")
+
+
+# with FileManager() as fm:
+#     print(fm)
+
+# ----
+
+
 
 
 
