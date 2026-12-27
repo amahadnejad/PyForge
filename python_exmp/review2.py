@@ -60,3 +60,25 @@ from functools import wraps
 # print(result)
 
 # ----
+
+def uppercase(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        result = func(*args, **kwargs)
+        return result.upper()
+    return wrapper
+
+def show_message(func):
+    def wrapper(*args, **kwargs):
+        print("Executing Function...")
+        result = func(*args, **kwargs)
+        return result
+    return wrapper
+
+@uppercase
+@show_message
+def greet(name):
+    return f"Hello {name}"
+
+result = greet("Amir")
+print(result)
