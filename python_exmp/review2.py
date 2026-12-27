@@ -1,6 +1,7 @@
 """
     Review 2
 """
+from functools import wraps
 
 # Decorators
 
@@ -22,25 +23,40 @@
 
 # ----
 
-from functools import wraps
+# def logger(func):
+#     @wraps(func)
+#     def wrapper(*args, **kwargs):
+#         print("Starting Function...")
+#         result = func(*args, **kwargs)
+#         return result
+#     return wrapper
 
-def logger(func):
-    @wraps(func)
-    def wrapper(*args, **kwargs):
-        print("Starting Function...")
-        result = func(*args, **kwargs)
-        return result
-    return wrapper
+# @logger
+# def multiply(a, b):
+#     return a * b
 
-@logger
-def multiply(a, b):
-    return a * b
+# print(multiply(5, 4))
+# print(multiply.__name__)
 
-print(multiply(5, 4))
-print(multiply.__name__)
+# ----
 
+# def repeat(times):
+#     def my_decorator(func):
+#         @wraps(func)
+#         def wrapper(*args, **kwargs):
+#             print(f"Repeating Function {times} Times.")
+#             for _ in range(times):
+#                 result = func(*args, **kwargs)
+#             return result
+#         return wrapper
+#     return my_decorator
 
+# @repeat(5)
+# def say_hello(name):
+#     print(f"Hello {name}")
+#     return name
 
+# result = say_hello("Amir")
+# print(result)
 
-
-
+# ----
