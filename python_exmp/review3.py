@@ -21,13 +21,26 @@
 
 import json
 
-with open('student.json', 'r') as file:
+# with open('student.json', 'r') as file:
+#     content = json.load(file)
+
+# content['score'] = 18
+
+# with open('student.json', 'w') as file:
+    # json.dump(content, file, indent=4)
+
+# print(content)
+
+# ----
+
+with open("student.json", 'r') as file:
     content = json.load(file)
 
-content['score'] = 18
-
 with open('student.json', 'w') as file:
+    content['city'] = "Berlin"
     json.dump(content, file, indent=4)
 
 print(content)
+
+
 
