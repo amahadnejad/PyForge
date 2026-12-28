@@ -62,8 +62,16 @@ import json
 
 # Map
 
-numbers = ['10', '20', '30', '40']
-result = map(int, numbers)
-print(list(result))
+# numbers = ['10', '20', '30', '40']
+# result = map(int, numbers)
+# print(list(result))
+
+# ----
+
+# numbers = [2, 4, 6, 8, 10]
+# result = map(lambda x: x ** 2, numbers)
+# print(list(result))
+
+# ----
 
 
