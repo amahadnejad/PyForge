@@ -255,11 +255,20 @@ import os
 
 from pathlib import Path
 
-folder = Path("PyForge")
-print("Exists: ", folder.exists())
-print("Is DIR: ", folder.is_dir())
-print("IS File: ", folder.is_file())
-print("Folder Name: ", folder.name)
+# folder = Path("PyForge")
+# print("Exists: ", folder.exists())
+# print("Is DIR: ", folder.is_dir())
+# print("IS File: ", folder.is_file())
+# print("Folder Name: ", folder.name)
+
+# ----
+
+import shutil
+
+shutil.copy("data.txt", "backup.txt")
+
+
+
 
 
 
