@@ -74,4 +74,11 @@ import json
 
 # ----
 
+from collections import Counter
+
+morning = Counter(["apple", "banana", "apple"])
+evening = Counter(["banana", "orange"])
+result = morning + evening
+print(result)
+
 
