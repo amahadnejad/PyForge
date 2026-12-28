@@ -247,11 +247,19 @@ from abc import ABC, abstractmethod
 
 import os
 
-os.mkdir("PyForge")
-if os.path.exists("PyForge"):
-    print("Folder Created Successfully!")
+# os.mkdir("PyForge")
+# if os.path.exists("PyForge"):
+#     print("Folder Created Successfully!")
 
+# ----
 
+from pathlib import Path
+
+folder = Path("PyForge")
+print("Exists: ", folder.exists())
+print("Is DIR: ", folder.is_dir())
+print("IS File: ", folder.is_file())
+print("Folder Name: ", folder.name)
 
 
 
