@@ -1,5 +1,5 @@
 {
     "name": "Laptop",
-    "price": 4500,
-    "quantity": 4
+    "price": 1200,
+    "category": "Electronics"
 }

@@ -33,14 +33,29 @@ import json
 
 # ----
 
-with open("student.json", 'r') as file:
-    content = json.load(file)
+# with open("student.json", 'r') as file:
+#     content = json.load(file)
 
-with open('student.json', 'w') as file:
-    content['city'] = "Berlin"
-    json.dump(content, file, indent=4)
+# with open('student.json', 'w') as file:
+#     content['city'] = "Berlin"
+#     json.dump(content, file, indent=4)
 
-print(content)
+# print(content)
 
+# ----
 
+# product = {
+#     "name": "Laptop",
+#     "price": 1200,
+#     "category": "Electronics"
+# }
 
+# with open('product.json', 'w') as file:
+#     json.dump(product, file, indent=4)
+
+# with open('product.json', 'r') as file:
+#     result = json.load(file)
+
+# print(result)
+
+# ----
