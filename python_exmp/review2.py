@@ -3,14 +3,6 @@
 """
 from functools import wraps
 
-from types import TracebackType
-
-from types import TracebackType
-
-from types import TracebackType
-
-from types import TracebackType
-
 
 # Decorators
 
@@ -286,11 +278,18 @@ import json
 
 # ----
 
+product = {
+    "name": "Laptop",
+    "price": 4500,
+    "quantity": 4
+}
 
+with open("product.json", 'w') as file:
+    json.dump(product, file, indent=4)
 
-
-
-
+with open("product.json", 'r') as file:
+    result = json.load(file)
+print(result)
 
 
 
