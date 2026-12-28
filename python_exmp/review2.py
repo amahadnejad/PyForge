@@ -265,7 +265,29 @@ from pathlib import Path
 
 import shutil
 
-shutil.copy("data.txt", "backup.txt")
+# shutil.copy("data.txt", "backup.txt")
+
+# ----
+
+import json
+
+# student = {
+#     "name": "Ali",
+#     "age": 21,
+#     "score": 19
+# }
+
+# data = json.dumps(student)
+# print(data)
+# result = json.loads(data)
+# print(result)
+# print(result["name"])
+# print(result["score"])
+
+# ----
+
+
+
 
 
 
