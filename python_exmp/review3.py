@@ -76,9 +76,20 @@ import json
 
 from collections import Counter
 
-morning = Counter(["apple", "banana", "apple"])
-evening = Counter(["banana", "orange"])
-result = morning + evening
+# morning = Counter(["apple", "banana", "apple"])
+# evening = Counter(["banana", "orange"])
+# result = morning + evening
+# print(result)
+
+# ----
+
+words = [
+    "python", "django", "python",
+    "java", "django", 'python',
+    'java', 'python'
+]
+
+result = Counter(words)
 print(result)
-
-
+most_common = result.most_common()
+print(most_common[0][0])
