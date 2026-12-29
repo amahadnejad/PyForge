@@ -37,9 +37,18 @@ class Member:
         print(f"Name: {self.name} | Member ID: {self.member_id} | Borrowed Books: {self.borrowed_books}")
 
 
-member = Member('Amir', 12)
-print(member.name)
-member.display_info()
+class Library:
+    def __init__(self):
+        self.books = []
+        self.members = []
+
+    def add_book(self, book):
+        self.books.append(book)
+        print("Book Added SuccessFully!")
+
+    def add_member(self, member):
+        self.members.append(member)
+        print("Member Added SuccessFully!")
 
 
 
@@ -48,8 +57,3 @@ member.display_info()
 
 
 
-
-# book = Book('Hobbit', 'Tolkien', '12', True)
-# book.display_info()
-# book.borrow()
-# book.return_book()
