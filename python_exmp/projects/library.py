@@ -3,7 +3,7 @@
 """
 
 class Book:
-    def __init__(self, title, author, book_id, is_available):
+    def __init__(self, title, author, book_id, is_available=True):
         self.title = title
         self.author = author
         self.book_id = book_id
@@ -43,10 +43,18 @@ class Library:
         self.members = []
 
     def add_book(self, book):
+        for existing_book in self.books:
+            if existing_book.book_id == book.book_id:
+                print("Book Already Exists!")
+                return
         self.books.append(book)
         print("Book Added SuccessFully!")
 
     def add_member(self, member):
+        for existing_member in self.members:
+            if existing_member.member_id == member.member_id:
+                print("Member Already Exists!")
+                return
         self.members.append(member)
         print("Member Added SuccessFully!")
 
@@ -80,11 +88,49 @@ class Library:
     def borrow_book(self, book_id, member_id):
         member = self.find_member(member_id)
         book = self.find_book(book_id)
+
         if book and member:
+
+            if book in member.borrowed_books:
+                print("This Member Already Borrowed This Book!")
+                return
+
             if book.is_available:
                 book.borrow()
                 member.borrowed_books.append(book)
             else:
                 print("Book Is Not Available!")
+
         else:
             print("Member or Book Not Found!")
+
+    def return_book(self, book_id, member_id):
+        book = self.find_book(book_id)
+        member = self.find_member(member_id)
+        if book and member:
+            if book in member.borrowed_books:
+                book.return_book()
+                member.borrowed_books.remove(book)
+            else:
+                print("This Book Was Not Borrowed By This Member!")
+        else:
+            print("Member or Book Not Found!")
+
+
+# Creating Object
+
+library = Library()
+
+book1 = Book("Python Basics", "John Doe", 101)
+member1 = Member("Amir", 1)
+
+library.add_book(book1)
+library.add_member(member1)
+
+library.borrow_book(101, 1)
+library.borrow_book(101, 1)
+
+
+
+
+
