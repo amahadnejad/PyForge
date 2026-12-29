@@ -34,7 +34,9 @@ class Member:
         self.borrowed_books = []
 
     def display_info(self):
-        print(f"Name: {self.name} | Member ID: {self.member_id} | Borrowed Books: {self.borrowed_books}")
+        print(f"Name: {self.name} | Member ID: {self.member_id} | Borrowed Books: ")
+        for book in self.borrowed_books:
+            print(book.title)
 
 
 class Library:
@@ -116,18 +118,22 @@ class Library:
     def return_book(self, book_id, member_id):
         book = self.find_book(book_id)
         member = self.find_member(member_id)
+
         if book and member:
+
             if book in member.borrowed_books:
                 book.return_book()
                 member.borrowed_books.remove(book)
+
             else:
                 print("This Book Was Not Borrowed By This Member!")
         else:
             print("Member or Book Not Found!")
 
 
-# Creating Object
+# ---- Test ----
 
+# Creating Object
 library = Library()
 
 book1 = Book("Python Basics", "John Doe", 101)
@@ -136,16 +142,33 @@ member1 = Member("Amir", 1)
 library.add_book(book1)
 library.add_member(member1)
 
-# library.borrow_book(101, 1)
-# library.borrow_book(101, 1)
+book2 = Book("Django Basics", "Mac Nas", 102)
+member2 = Member("Ali", 2)
 
-# library.borrow_book(999, 1)
-# library.borrow_book(101, 999)
-
-# ----
-
-# book2 = Book('Python Advanced', 'Mac', 2)
-# library.add_book(book2)
-
-member2 = Member("Jef", 2)
+library.add_book(book2)
 library.add_member(member2)
+
+library.borrow_book(101, 1)
+library.borrow_book(102, 2)
+
+print('----\n')
+
+library.display_books()
+
+print('----\n')
+
+library.display_members()
+
+print('----\n')
+
+library.return_book(101, 1)
+
+print('----\n')
+
+library.display_books()
+
+print('----\n')
+
+library.display_members()
+
+
