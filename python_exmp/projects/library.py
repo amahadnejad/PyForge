@@ -44,14 +44,23 @@ class Library:
 
     def add_book(self, book):
         for existing_book in self.books:
+            if book.book_id <= 0:
+                print("Invalid Book ID!")
+                return
+
             if existing_book.book_id == book.book_id:
                 print("Book Already Exists!")
                 return
+
         self.books.append(book)
         print("Book Added SuccessFully!")
 
     def add_member(self, member):
         for existing_member in self.members:
+            if member.member_id <= 0:
+                print("Invalid Member ID!")
+                return
+
             if existing_member.member_id == member.member_id:
                 print("Member Already Exists!")
                 return
@@ -127,10 +136,16 @@ member1 = Member("Amir", 1)
 library.add_book(book1)
 library.add_member(member1)
 
-library.borrow_book(101, 1)
-library.borrow_book(101, 1)
+# library.borrow_book(101, 1)
+# library.borrow_book(101, 1)
 
+# library.borrow_book(999, 1)
+# library.borrow_book(101, 999)
 
+# ----
 
+# book2 = Book('Python Advanced', 'Mac', 2)
+# library.add_book(book2)
 
-
+member2 = Member("Jef", 2)
+library.add_member(member2)
