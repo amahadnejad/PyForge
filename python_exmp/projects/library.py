@@ -50,10 +50,41 @@ class Library:
         self.members.append(member)
         print("Member Added SuccessFully!")
 
+    def find_book(self, book_id):
+        for book in self.books:
+            if book.book_id == book_id:
+                return book
+        return None
 
 
+    def find_member(self, member_id):
+        for member in self.members:
+            if member.member_id == member_id:
+                return member
+        return None
 
+    def display_books(self):
+        if self.books:
+            for book in self.books:
+                book.display_info()
+        else:
+            print("No Books Available!")
 
+    def display_members(self):
+        if self.members:
+            for member in self.members:
+                member.display_info()
+        else:
+            print("No Members Available!")
 
-
-
+    def borrow_book(self, book_id, member_id):
+        member = self.find_member(member_id)
+        book = self.find_book(book_id)
+        if book and member:
+            if book.is_available:
+                book.borrow()
+                member.borrowed_books.append(book)
+            else:
+                print("Book Is Not Available!")
+        else:
+            print("Member or Book Not Found!")
