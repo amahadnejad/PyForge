@@ -27,7 +27,29 @@ class Book:
             print("Book Is Already Available!")
 
 
-book = Book('Hobbit', 'Tolkien', '12', True)
-book.display_info()
-book.borrow()
-book.return_book()
+class Member:
+    def __init__(self, name, member_id):
+        self.name = name
+        self.member_id = member_id
+        self.borrowed_books = []
+
+    def display_info(self):
+        print(f"Name: {self.name} | Member ID: {self.member_id} | Borrowed Books: {self.borrowed_books}")
+
+
+member = Member('Amir', 12)
+print(member.name)
+member.display_info()
+
+
+
+
+
+
+
+
+
+# book = Book('Hobbit', 'Tolkien', '12', True)
+# book.display_info()
+# book.borrow()
+# book.return_book()
