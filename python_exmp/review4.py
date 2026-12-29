@@ -23,4 +23,15 @@ import json
 
 # ----
 
+with open('student.json', 'r') as file:
+    content = json.load(file)
+
+content['city'] = 'Berlin'
+
+with open('student.json', 'w') as file:
+    json.dump(content, file, indent=4)
+
+print(content)
+
+
 
