@@ -1,6 +1,17 @@
-{
-    "name": "Ali",
-    "age": 20,
-    "score": 18,
-    "city": "Berlin"
-}
+[
+    {
+        "name": "John",
+        "age": 25,
+        "grade": 20
+    },
+    {
+        "name": "Mac",
+        "age": 21,
+        "grade": 16
+    },
+    {
+        "name": "Larry",
+        "age": 29,
+        "grade": 18
+    }
+]

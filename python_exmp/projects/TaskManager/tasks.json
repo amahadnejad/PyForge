@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Learn Python",
+        "description": "Practice OOP",
+        "Completed": false
+    },
+    {
+        "title": "Learn Git",
+        "description": "Practice Git And GitHub",
+        "Completed": true
+    },
+    {
+        "title": "Learn Docker",
+        "description": "Learn About Containers",
+        "Completed": false
+    },
+    {
+        "title": "Learn Django",
+        "description": "Learn DRF",
+        "Completed": false
+    }
+]
