@@ -6,22 +6,23 @@ class Task:
 
     def mark_completed(self):
         self.completed = True
-        print(f"Task {self.title} Completed Successfully.")
+        print(f"Task {self.title} Completed Successfully. \n")
 
     def mark_pending(self):
         self.completed = False
-        print(f"Task {self.title} Marked As Pending!")
+        print(f"Task {self.title} Marked As Pending! \n")
 
     def display_info(self):
         status = "Completed" if self.completed else "Pending"
-        print(f"{task.title} : {task.description} -> {status} \n")
+        print(f"{self.title} : {self.description} -> {status} \n")
 
 
-task = Task('Learn Python', "Practice OOP")
-task.display_info()
+task1 = Task('Learn Python', "Practice OOP")
+task2 = Task("Learn Git", "Practice Git And GitHub")
+task3 = Task("Learn Docker", "Learn About Containers")
 
-task.mark_completed()
-task.display_info()
+task2.mark_completed()
 
-task.mark_pending()
-task.display_info()
+task1.display_info()
+task2.display_info()
+task3.display_info()
