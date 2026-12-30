@@ -25,8 +25,10 @@ task2.mark_completed()
 
 tasks = [task1, task2, task3]
 
+task4 = Task('Learn Django', "Learn DRF")
+tasks.append(task4)
+
 for task in tasks:
-    if not task.completed:
         task.display_info()
 
 
