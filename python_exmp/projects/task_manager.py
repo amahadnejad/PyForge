@@ -26,7 +26,8 @@ task2.mark_completed()
 tasks = [task1, task2, task3]
 
 for task in tasks:
-    task.display_info()
+    if task.completed:
+        task.display_info()
 
 
 
