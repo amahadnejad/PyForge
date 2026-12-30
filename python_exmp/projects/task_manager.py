@@ -22,6 +22,8 @@ task2 = Task("Learn Git", "Practice Git And GitHub")
 task3 = Task("Learn Docker", "Learn About Containers")
 
 task2.mark_completed()
+task3.mark_completed()
+task3.mark_pending()
 
 tasks = [task1, task2, task3]
 
