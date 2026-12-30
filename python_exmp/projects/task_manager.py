@@ -12,12 +12,16 @@ class Task:
         self.completed = False
         print(f"Task {self.title} Marked As Pending!")
 
+    def display_info(self):
+        status = "Completed" if self.completed else "Pending"
+        print(f"{task.title} : {task.description} -> {status} \n")
+
 
 task = Task('Learn Python', "Practice OOP")
-print(f"{task.title} : {task.description} -> {task.completed} \n ")
+task.display_info()
 
 task.mark_completed()
-print(f"{task.title} : {task.description} -> {task.completed} \n")
+task.display_info()
 
 task.mark_pending()
-print(f"{task.title} : {task.description} -> {task.completed}")
+task.display_info()
