@@ -23,6 +23,10 @@ task3 = Task("Learn Docker", "Learn About Containers")
 
 task2.mark_completed()
 
-task1.display_info()
-task2.display_info()
-task3.display_info()
+tasks = [task1, task2, task3]
+
+for task in tasks:
+    task.display_info()
+
+
+
