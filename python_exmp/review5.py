@@ -55,9 +55,16 @@ import os
 
 # ----
 
-path = "projects/TaskManager/tasks.json"
-folder = os.path.dirname(path)
-print(folder)
+# path = "projects/TaskManager/tasks.json"
+# folder = os.path.dirname(path)
+# print(folder)
+
+# ----
+
+filename = 'students.csv'
+name , extension = os.path.splitext(filename)
+print(name)
+print(extension)
 
 
 
