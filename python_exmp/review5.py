@@ -28,7 +28,18 @@ import time
 
 # ----
 
-current_time = time.ctime()
-print("Today's Date & Time: ", current_time)
+# current_time = time.ctime()
+# print("Today's Date & Time: ", current_time)
+
+# ----
+
+import os
+
+folder = "Pyforge"
+filename = 'students.json'
+
+file_path = os.path.join(folder, filename)
+print(file_path)
+
 
 
