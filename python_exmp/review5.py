@@ -61,11 +61,16 @@ import os
 
 # ----
 
-filename = 'students.csv'
-name , extension = os.path.splitext(filename)
-print(name)
-print(extension)
+# filename = 'students.csv'
+# name , extension = os.path.splitext(filename)
+# print(name)
+# print(extension)
 
+# ----
 
+# path = "students.json"
+# full_path = os.path.abspath(path)
+# print(full_path)
 
+# ----
 
