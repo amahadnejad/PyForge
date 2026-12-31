@@ -35,11 +35,26 @@ import time
 
 import os
 
-folder = "Pyforge"
-filename = 'students.json'
+# folder = "Pyforge"
+# filename = 'students.json'
 
-file_path = os.path.join(folder, filename)
-print(file_path)
+# file_path = os.path.join(folder, filename)
+# print(file_path)
+
+# ----
+
+# path = "Data/students.json"
+# filename = os.path.basename(path)
+# print(filename)
+
+# ----
+
+path = "projects/TaskManager/tasks.json"
+filename = os.path.basename(path)
+print(filename)
+
+
+
 
 
 
