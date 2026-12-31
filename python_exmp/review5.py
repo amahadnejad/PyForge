@@ -1,0 +1,15 @@
+"""
+    Time -> Counter - time - map
+"""
+
+from collections import Counter
+
+# counter1 = Counter({'apple': 3, 'banana': 2})
+# counter2 = Counter({'apple': 2, 'orange': 4})
+# counter1.update(counter2)
+# print(counter1)
+
+# ----
+
+
+
