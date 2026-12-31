@@ -13,12 +13,18 @@ from collections import Counter
 
 import time
 
-print('Hello')
-time.sleep(2)
-print("Python")
-time.sleep(3)
-print("Pyforge!")
+# print('Hello')
+# time.sleep(2)
+# print("Python")
+# time.sleep(3)
+# print("Pyforge!")
 
+# ----
+
+start = time.time()
+time.sleep(3)
+end = time.time()
+print("Execution Time: ", end - start)
 
 
 
