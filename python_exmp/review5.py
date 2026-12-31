@@ -11,5 +11,15 @@ from collections import Counter
 
 # ----
 
+import time
+
+print('Hello')
+time.sleep(2)
+print("Python")
+time.sleep(3)
+print("Pyforge!")
+
+
+
 
 
