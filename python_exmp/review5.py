@@ -21,11 +21,14 @@ import time
 
 # ----
 
-start = time.time()
-time.sleep(3)
-end = time.time()
-print("Execution Time: ", end - start)
+# start = time.time()
+# time.sleep(3)
+# end = time.time()
+# print("Execution Time: ", end - start)
 
+# ----
 
+current_time = time.ctime()
+print("Today's Date & Time: ", current_time)
 
 
