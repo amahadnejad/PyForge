@@ -49,11 +49,15 @@ import os
 
 # ----
 
+# path = "projects/TaskManager/tasks.json"
+# filename = os.path.basename(path)
+# print(filename)
+
+# ----
+
 path = "projects/TaskManager/tasks.json"
-filename = os.path.basename(path)
-print(filename)
-
-
+folder = os.path.dirname(path)
+print(folder)
 
 
 
